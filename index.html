@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>HiJiQiMao · 星穹对决与我的创作</title>
+<meta name="description" content="我是 HiJiQiMao，做游戏、拍短片，也探索人工智能。来试试《星穹对决》，在线对战、下载离线版，或用自己的题库上课。">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://hijiqimao.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hijiqimao.github.io/">
+<meta property="og:image" content="https://hijiqimao.github.io/assets/hero-doraemon-v2.webp">
+<meta property="og:title" content="HiJiQiMao · 星穹对决">
+<meta property="og:description" content="把课堂变成答题擂台。在线试玩、离线下载和备课教程。">
+<style>
+:root{--blue:#06c;--ink:#191b22;--muted:#5c616d;--line:#dcdfe6;--ice:#f5f5f7;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);scroll-padding-top:74px;scroll-behavior:smooth;background:white}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button,a,summary{cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;border:0;background:none;padding:0}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid #0a76ed;outline-offset:4px}
+.wrap{width:min(100% - 48px,1000px);margin-inline:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:saturate(170%) blur(18px);-webkit-backdrop-filter:saturate(170%) blur(18px);border-bottom:1px solid #1c213012}
+nav,.navlinks,.actions,footer .wrap,.pill,.share,.brand{display:flex;align-items:center}
+nav,footer .wrap{justify-content:space-between}
+nav{min-height:58px;font-size:14px}
+.brand{width:auto;height:50px;justify-content:flex-start;color:#1d1d1f;font-weight:650;font-size:16px;letter-spacing:-.04em;position:relative;gap:7px}.brand span{width:5px;height:5px;border-radius:50%;background:#0077ed;display:block;margin-top:-11px}
+.navlinks{gap:clamp(22px,3.6vw,44px)}
+.navlinks a,.share{color:inherit;line-height:44px}
+.share{gap:5px;color:var(--blue);font-weight:500}
+.share svg{width:17px;height:19px}
+.hero{text-align:center;padding-top:clamp(31px,5.3vh,74px)}
+h1{font-size:clamp(58px,7.6vw,96px);line-height:1.09;letter-spacing:-.058em;font-weight:720}
+.byline{margin:10px 0 0;font-size:clamp(18px,2.1vw,26px);letter-spacing:.02em;font-weight:550;line-height:1.42}
+.byline span{color:#1265c8;background:linear-gradient(108deg,#0065c6 7%,#5259d5 47%,#9740b2 82%,#be486a);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.heroimage{width:min(95%,85vh,800px);display:block;margin:clamp(18px,3.3vh,40px) auto 0;height:auto}
+#game{text-align:center;padding-top:clamp(16px,2.8vh,34px)}
+h2{font-size:clamp(32px,4vw,50px);line-height:1.22;letter-spacing:-.036em;font-weight:680}
+#game h2 span{font-size:.92em;letter-spacing:-.05em}
+.lead{font-size:clamp(17px,1.75vw,21px);margin:10px auto 0;color:var(--muted)}
+.actions{justify-content:center;gap:14px;flex-wrap:wrap;margin-top:23px}
+.pill{gap:8px;justify-content:center;border-radius:90px;background:#066ad8;color:#fff;font-size:17px;font-weight:500;line-height:1.25;min-height:48px;padding:12px 24px;transition:background-color .2s}
+.pill svg{height:18px;width:18px}
+.pill:hover{background:#0073e8;text-decoration:none}
+.pill.line{color:var(--blue);border:1px solid #076bd3;background:transparent}
+.pill.line:hover{background:#eef6ff}
+.demo{padding:clamp(50px,6vw,78px) 0 clamp(58px,7vw,96px)}
+.demo h3.intro{font-size:clamp(22px,2.5vw,28px);line-height:1.3;text-align:center;font-weight:610;letter-spacing:-.02em}
+.demo .nx{margin-top:18px}
+.study,footer{background:var(--ice)}
+.study{padding:clamp(56px,7.5vw,98px) 0 76px}
+.narrow{width:min(100% - 48px,780px);margin:auto}
+.study h2{text-align:center;font-size:clamp(29px,3.5vw,43px)}
+.study .lead{text-align:center;font-size:17px}
+#links{margin-top:40px;display:grid;gap:12px}
+.resource,details{background:white;border-radius:22px}
+.resource{display:flex;gap:22px;align-items:center;justify-content:space-between;padding:26px 30px}
+.resource h3{font-size:21px;line-height:1.35;letter-spacing:-.02em}
+.resource p,details p,.fine{font-size:15px;color:var(--muted);line-height:1.8;margin-top:6px}
+.resource .pill{font-size:16px;flex-shrink:0;min-height:44px;padding:11px 20px}
+.fine{text-align:center;font-size:14px;margin-top:15px}
+#guide{margin-top:66px}
+#guide h2{margin-bottom:28px}
+details{margin:10px auto;overflow:hidden}
+summary{position:relative;font-size:18px;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px;padding:18px 30px;font-weight:560;line-height:1.45}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";width:10px;height:10px;flex-shrink:0;border:solid #70737d;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px)}
+details[open] summary:after{transform:rotate(225deg) translate(-2px,-2px)}
+details p{margin:0;padding:0 30px 22px;font-size:16px}
+details p+p{padding-top:0}
+summary:focus-visible{outline-offset:-5px;border-radius:20px}
+footer .wrap{border-top:1px solid var(--line);font-size:14px;padding:24px 0 34px;color:#646974;gap:20px}
+footer a,footer .footerlink{color:inherit}footer .footerlink{font:inherit;border:0;background:none;padding:0;cursor:pointer}
+dialog{position:fixed;padding:42px 24px 28px;color:inherit;text-align:center;border:0;border-radius:30px;width:min(92vw,370px);max-height:calc(100dvh - 32px);overflow:auto;box-shadow:0 20px 80px #122d5233}
+dialog::backdrop{background:#11162663;backdrop-filter:blur(8px)}
+dialog h2{font-size:26px}
+dialog img{display:block;margin:8px auto 0;width:206px;max-width:100%}
+#addr{font:500 15px/1.6 -apple-system,sans-serif;color:#36425c;user-select:all;overflow-wrap:anywhere}
+#close,#contact-close{position:absolute;right:14px;top:14px;width:36px;height:36px;background:#f4f4f6;border-radius:50%;display:grid;place-items:center;z-index:1}
+dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
+#notice{font-size:14px;min-height:22px;color:#275b42;margin:14px 0 -8px}
+.contact-copy{color:var(--muted);font-size:15px;margin-top:8px}
+.contact-qr{display:block;width:min(206px,68vw);height:auto;aspect-ratio:1;object-fit:cover;margin:14px auto 8px;border-radius:16px;box-shadow:0 5px 22px #1d355714}
+.wechat-id{margin:14px 0 4px;padding:13px 14px 13px 18px;background:#f5f5f7;border-radius:16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wechat-id code{font:600 18px/1.2 -apple-system,BlinkMacSystemFont,"SF Mono",monospace;letter-spacing:.02em;color:#202124}
+.wechat-id .pill{font-size:14px;min-height:40px;padding:9px 13px;white-space:nowrap}
+@media(max-width:699px){
+ .wrap{width:calc(100% - 32px)}
+ .narrow{width:calc(100% - 32px)}
+ nav{min-height:52px;font-size:14px}
+ .navlinks{gap:clamp(15px,4.4vw,30px)}
+ .brand img{width:30px}
+ .hero{padding-top:clamp(35px,6vh,62px)}
+ h1{font-size:clamp(50px,14vw,74px)}
+ .byline{font-size:clamp(17px,4.6vw,23px);margin-top:10px}
+ .heroimage{width:100%;margin-top:29px}
+ #game{padding-top:30px}
+ #game h2{font-size:clamp(28px,8vw,39px)}
+ .lead{margin-top:8px;font-size:16px}
+ .actions{margin-top:20px;gap:12px}
+ .pill{min-height:46px;font-size:16px;padding:11px 20px}
+ .demo{padding-top:56px}
+ .demo .nx{margin-top:16px}
+ .study{padding-bottom:40px}
+ .study .lead{font-size:15px}
+ #links{margin-top:26px}
+ .resource{display:block;padding:23px 22px}
+ dialog{padding:40px 18px 24px;border-radius:26px}
+ .contact-qr{width:min(206px,68vw)}
+ .wechat-id{padding:12px;gap:8px}
+ .wechat-id code{font-size:16px}
+ .wechat-id .pill{font-size:13px;padding-inline:11px}
+ .resource p{font-size:15px;margin:6px 0 16px}
+ .resource .pill{width:100%}
+ .resource h3{font-size:19px}
+ #guide{margin-top:52px}
+ summary{padding:17px 22px;min-height:66px;font-size:17px}
+ details p{padding:0 22px 20px;font-size:15px}
+ footer .wrap{font-size:13px;gap:12px}
+}
+@media(max-width:359px){.navlinks{gap:14px;font-size:13px}.pill{font-size:15px;padding-inline:15px}.share svg{display:none}.lead{font-size:15px}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+
+.nx{color:#18191e;margin:30px auto 0;line-height:1.5;letter-spacing:0;text-align:left}
+.nx *{box-sizing:border-box}
+.nx button{font-family:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer;color:inherit;border:0;padding:0;background:none}
+.nx button:focus-visible{outline:3px solid #1673ea;outline-offset:2px}
+.nx .nx-switch{display:flex;align-items:stretch;width:min(100%,350px);margin:0 auto 24px;padding:4px;background:#eeeef1;border-radius:28px}
+.nx .nx-switch button{flex:1 1 auto;border-radius:24px;font-size:15px;white-space:nowrap;min-height:40px;line-height:1.2;font-weight:500;color:#505259}
+.nx .nx-switch button[aria-pressed=true]{background:white;color:#16171a;box-shadow:0 1px 5px #202c431f,0 1px 1px #202c430a;font-weight:600}
+.nx .nx-stage{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:clamp(20px,5vw,72px);padding:clamp(32px,5vw,64px);border-radius:32px;background:linear-gradient(125deg,#f7f8fb 25%,#e5edfc);min-height:440px}
+.nx .nx-ask{min-width:0}
+.nx .nx-line{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;font-size:15px;font-weight:600;color:#125cc0}
+.nx .nx-reset{display:flex;align-items:center;justify-content:center;gap:4px;color:#525966;font-size:14px;min-height:38px;font-weight:400}
+.nx .nx-reset svg{width:16px;height:16px}
+.nx .nx-ask h3{font-size:clamp(22px,2.2vw,30px);line-height:1.4;letter-spacing:-.025em;font-weight:650;margin:0 0 24px;color:#161922}
+.nx .nx-answers{display:grid;gap:10px}
+.nx .nx-answer{padding:12px 16px;background:white;display:flex;align-items:center;gap:15px;min-height:50px;border-radius:16px;text-align:left;font-size:17px;font-weight:500;box-shadow:0 2px 6px #25468107,inset 0 0 0 1px #3642630d}
+.nx .nx-answer span{display:grid;place-items:center;border-radius:50%;font-size:14px;color:#555d70;background:#f1f3f8;width:26px;height:26px;font-variant-numeric:tabular-nums}
+.nx .nx-answer[aria-disabled=true]{cursor:default}
+.nx .nx-answer.good{background:#e6f7ed;color:#166437;box-shadow:inset 0 0 0 1px #70ba9688}
+.nx .nx-answer.bad{background:#fff0ef;color:#ad2c22;box-shadow:inset 0 0 0 1px #e5938f99}
+.nx .nx-answer.chosen{background:#e4eeff;box-shadow:inset 0 0 0 1px #4384ea77;color:#1354bd}
+.nx .nx-answer:is(.good,.bad,.chosen) span{color:inherit;background:#ffffffbf}
+.nx .nx-info{min-height:3em;margin:18px 0 0;font-size:16px;color:#4d596f;line-height:1.5}
+.nx .nx-info[data-ok=true]{color:#146836}
+.nx .nx-view{position:relative;display:grid;place-items:center;width:100%;max-width:342px;aspect-ratio:1;justify-self:center}
+.nx .nx-board{display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:repeat(7,1fr);background:linear-gradient(145deg,#fafcff,#e0e8f4);border:1px solid #ffffffd9;width:100%;height:100%;border-radius:8%;box-shadow:0 4px 0 #c2cfe0,0 6px 0 #acbccf,0 20px 35px -8px #445c8a48,inset 2px 2px 5px #fff;position:relative;isolation:isolate}
+.nx .nx-board:before{content:"";position:absolute;inset:7.142857%;background:linear-gradient(90deg,#9bacc7 1px,transparent 1px) 0 0 /16.666666% 100%,linear-gradient(#9bacc7 1px,transparent 1px) 0 0 /100% 16.666666%;box-shadow:1px 1px #9bacc7;pointer-events:none;z-index:-1}
+.nx .nx-place{display:grid;place-items:center;border-radius:50%;width:100%;height:100%}
+.nx .nx-place:disabled{opacity:1;cursor:default}
+.nx .nx-place:before{content:"";width:81%;aspect-ratio:1;border-radius:100%}
+.nx .nx-place.black:before{background:radial-gradient(circle at 34% 23%,#697586,#2b3445 28%,#0b1120 64%,#1f2938 85%);box-shadow:inset 1px 1px 2px #c0d4f35c,0 2px 2px #15234188,1px 5px 6px #1223434a}
+.nx .nx-place.white:before{background:radial-gradient(circle at 33% 25%,#fff 6%,#fafbff 36%,#d3dced 70%,#a4b2c9);box-shadow:inset 1px 1px 3px #fff,0 2px 2px #687ba58a,1px 5px 6px #33467445}
+.nx .nx-place.win:before{outline:2px solid #0072f5;outline-offset:1px}
+.nx .nx-place.miss:before{width:34%;background:#d4453f}
+.nx .nx-pie{width:92%;height:auto;filter:drop-shadow(0 9px 13px #224f9233)}
+.nx .nx-order{display:flex;flex-direction:column;gap:12px;width:90%}
+.nx .nx-slot{display:flex;align-items:center;gap:20px;padding:14px 18px;min-height:64px;border-radius:18px;border:1px dashed #9db0d1;color:#536280;font-size:17px;background:#ffffff63}
+.nx .nx-slot.filled{color:#165ac4;background:#fff;border:1px solid white;box-shadow:0 8px 20px #3b5a9221;font-weight:600}
+.nx .nx-slot span{color:inherit;font-size:15px;font-weight:600}
+@media(hover:hover){.nx .nx-answer:not([aria-disabled=true]):hover{box-shadow:inset 0 0 0 1px #4384ea99}.nx .nx-place:enabled:hover:before{background:#3e78d552}}
+@media(max-width:699px){
+ .nx .nx-stage{grid-template-columns:1fr;gap:14px;padding:18px clamp(12px,5vw,28px) 36px;border-radius:24px}
+ .nx .nx-switch{margin-bottom:16px}.nx .nx-switch button{font-size:14px}
+ .nx .nx-line{margin-bottom:6px}.nx .nx-ask h3{font-size:21px;margin-bottom:14px}
+ .nx .nx-answer{font-size:16px;padding:10px;min-height:46px;gap:10px;border-radius:13px}
+ .nx .nx-answers{gap:8px}.nx .nx-info{font-size:15px;margin-top:12px;min-height:1.5em}
+ .nx .nx-view{max-width:288px}.nx .nx-view:not(.nx-grid){aspect-ratio:auto}
+ .nx .nx-order{width:100%;gap:7px}.nx .nx-slot{min-height:42px;padding:8px 15px;border-radius:12px;font-size:16px}
+ .nx .nx-pie{width:75%;max-width:195px}
+}
+
+</style>
+</head>
+<body id="top">
+<header>
+ <nav class="wrap" aria-label="主导航">
+  <a href="#top" class="brand" aria-label="HiJiQiMao 首页">HiJiQiMao<span aria-hidden="true"></span></a>
+  <div class="navlinks">
+   <a href="#game">星穹对决</a><a href="#download">下载</a><a href="#guide">使用手册</a>
+   <button class="share" id="contact" aria-haspopup="dialog"><svg viewBox="0 0 21 21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 10.1a7.6 7.6 0 0 1-7.7 7.6c-1.3 0-2.6-.3-3.7-.9L2.8 18l1.1-3.4a7.5 7.5 0 1 1 13.9-4.5Z"/><path d="M7.1 9.8h.1m3.3 0h.1m3.3 0h.1"/></svg>联系作者</button>
+  </div>
+ </nav>
+</header>
+<main>
+ <section class="hero" id="about" aria-labelledby="name">
+  <h1 id="name">HiJiQiMao</h1>
+  <p class="byline"><span>做游戏，拍短片，探索人工智能。</span></p>
+  <img class="heroimage" src="assets/hero-doraemon-v2.webp" fetchpriority="high" width="1774" height="887" alt="哆啦A梦在白色留白中戴着竹蜻蜓飞来">
+ </section>
+ <section class="wrap" id="game" aria-labelledby="nova">
+  <h2 id="nova">星穹对决 <span>NOVA</span></h2>
+  <p class="lead">选好英雄，答对题就能出招。</p>
+  <div class="actions">
+   <a class="pill" href="https://hijiqimao.github.io/star-duel-classroom/"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>在线试玩</a>
+   <a class="pill line" href="#download">下载离线版</a>
+  </div>
+ </section>
+ <section class="wrap demo" aria-labelledby="try">
+  <h3 class="intro" id="try">先来一道？</h3>
+  <div class="nx" aria-label="课堂玩法体验" role="group">
+  <div class="nx-switch" role="group" aria-label="选择玩法">
+    <button type="button" aria-pressed="true">答题五子棋</button>
+    <button type="button" aria-pressed="false">图片题</button>
+    <button type="button" aria-pressed="false">排序题</button>
+  </div>
+  <div class="nx-stage">
+    <div class="nx-ask">
+      <div class="nx-line"><span class="nx-kind"></span><button class="nx-reset" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7"/></svg>重试</button></div>
+      <h3 class="nx-title"></h3>
+      <div class="nx-answers"></div>
+      <p class="nx-info" role="status" aria-live="polite"></p>
+    </div>
+    <div class="nx-view"></div>
+  </div>
+</div>
+<script>
+(()=>{
+  const root=document.currentScript.previousElementSibling;
+  const get=k=>root.querySelector('.nx-'+k);
+  const tabs=[...get('switch').children], view=get('view'), answers=get('answers'), info=get('info');
+  const data=[
+    ['语文 · 答题落子','“春眠不觉晓”出自哪首诗？',['《静夜思》','《春晓》','《春夜喜雨》'],'答对就能落一颗黑子。'],
+    ['数学 · 看图选一选','蓝色部分占整个圆的几分之几？',['八分之三','八分之五','四分之三'],'每一块扇形的面积都相等。'],
+    ['历史 · 按顺序点击','按从早到晚的顺序排列朝代。',['唐朝','明朝','汉朝'],'依次点选，选满三个自动判分。']
+  ];
+  let mode=0,done=false,order=[];
+  const tell=(s,ok=false)=>{info.textContent=s;info.dataset.ok=ok};
+  function board(){
+    view.innerHTML='<div class="nx-board" role="group" aria-label="七行七列五子棋盘，黑棋在第4行第2、3、5、6列"></div>';
+    const grid=get('board');
+    for(let i=0;i<49;i++){
+      const color=[10,16,22,23,25,26].includes(i)?'black':[9,17,18,29,32,39].includes(i)?'white':'';
+      const b=document.createElement('button');
+      b.type='button';b.disabled=true;b.className='nx-place '+color;
+      b.setAttribute('aria-label','第'+(Math.floor(i/7)+1)+'行第'+(i%7+1)+'列，'+(color==='black'?'黑棋':color==='white'?'白棋':'空位'));
+      b.onclick=()=>{
+        grid.querySelector('.miss')?.classList.remove('miss');
+        if(i!==24){b.classList.add('miss');tell('再想想，哪一行还差一颗黑子？');return}
+        b.classList.add('black');b.setAttribute('aria-label','第4行第4列，黑棋');
+        for(const c of grid.children)c.disabled=true;
+        for(let j=22;j<=26;j++)grid.children[j].classList.add('win');
+        tell('五子连成一线，你赢了！',true);
+      };
+      grid.append(b);
+    }
+  }
+  function pie(){
+    let svg='<svg class="nx-pie" viewBox="0 0 220 220" role="img" aria-label="一个圆平均分成八份，三份涂成蓝色"><circle cx="110" cy="115" r="102" fill="#b7c8e2"/>';
+    for(let i=0;i<8;i++)svg+='<path d="M110 110V8A102 102 0 0 1 182.125 37.875Z" transform="rotate('+i*45+' 110 110)" fill="'+(i<3?'#1873ec':'#f8fbff')+'" stroke="#d3e1f5" stroke-width="2.5" stroke-linejoin="round"/>';
+    view.innerHTML=svg+'</svg>';
+  }
+  function slots(){
+    view.innerHTML='<div class="nx-order">'+[0,1,2].map((_,i)=>'<div class="nx-slot '+(i<order.length?'filled':'')+'"><span>'+(i+1)+'</span>'+(i<order.length?data[2][2][order[i]]:'待选择')+'</div>').join('')+'</div>';
+  }
+  function choose(i,b){
+    if(done)return;
+    if(mode===2){
+      if(order.includes(i))return;
+      order.push(i);b.classList.add('chosen');b.setAttribute('aria-disabled','true');b.firstChild.textContent=order.length;slots();
+      if(order.length<3){tell('还需选择 '+(3-order.length)+' 个朝代。');return}
+      done=true;
+      const ok=order.join('')==='201';
+      tell(ok?'答对了！汉朝、唐朝、明朝。':'正确顺序是汉朝、唐朝、明朝。点「重试」再排一次。',ok);
+      return;
+    }
+    if(i!==(mode===0?1:0)){b.classList.add('bad');tell(mode===0?'再试一次。这是孟浩然写的诗。':'再数一数，蓝色有几块？');return}
+    done=true;
+    for(const c of answers.children){c.classList.remove('bad');c.setAttribute('aria-disabled','true')}
+    b.classList.add('good');
+    if(mode===1){tell('答对了！八等份里有三份是蓝色。',true);return}
+    for(const c of get('board').children)if(!c.classList.contains('black')&&!c.classList.contains('white'))c.disabled=false;
+    tell('答对了！点棋盘的空位，把五颗黑子连成一线。',true);
+  }
+  function show(i){
+    mode=i;done=false;order=[];tabs.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+    const [kind,title,options,hint]=data[i];
+    get('kind').textContent=kind;get('title').textContent=title;tell(hint);
+    answers.textContent='';view.classList.toggle('nx-grid',!i);
+    [board,pie,slots][i]();
+    options.forEach((text,j)=>{
+      const b=document.createElement('button');b.type='button';b.className='nx-answer';
+      b.innerHTML='<span aria-hidden="true">'+(i===2?'＋':String(j+1))+'</span>'+text;
+      b.onclick=()=>choose(j,b);answers.append(b);
+    });
+  }
+  tabs.forEach((b,i)=>b.onclick=()=>show(i));get('reset').onclick=()=>show(mode);show(0);
+})();
+</script>
+ </section>
+ <section class="study" id="download" aria-labelledby="materials">
+  <div class="narrow">
+   <h2 id="materials">带进教室，离线也能玩。</h2>
+   <p class="lead">建议课前用电脑下载，拷到教室就能开一局。</p>
+   <div id="links">
+    <article class="resource">
+     <div><h3>星穹对决 · 单文件版</h3><p>版本 5.5.0 · 约 58 MB<br>用浏览器打开下载的网页文件，无需安装。</p></div>
+     <a class="pill" href="https://hijiqimao.github.io/star-duel-classroom/index.html" download="星穹对决-NOVA-5.5.0.html">下载离线版</a>
+    </article>
+    <article class="resource">
+     <div><h3>备课题库模板</h3><p>用表格软件替换示例题，在游戏里导入自己的题库。</p></div>
+     <a class="pill line" href="assets/quiz.csv" download="题库模板.csv">下载模板</a>
+    </article>
+   </div>
+   <p class="fine">微信里下载不了？点右上角，选择在浏览器中打开。</p>
+   <section id="guide" aria-labelledby="manual">
+    <h2 id="manual">使用手册</h2>
+    <details>
+     <summary>第一次玩，怎么开始一场对决？</summary>
+     <p>点<a href="https://hijiqimao.github.io/star-duel-classroom/">在线试玩</a>，等游戏加载完，选择「进入游戏」里的「经典对决」。双方选好英雄后开始答题。每累计答对三题，英雄就会释放一次大招。</p>
+     <p>想先熟悉操作，可以在封面点「演武场」试招。课堂上如果误判了上一题，点「暂停」里的「撤回上题」即可恢复分数和能量。</p>
+    </details>
+    <details>
+     <summary>怎么用自己的题目上课？</summary>
+     <p>先<a href="assets/quiz.csv" download="题库模板.csv">下载题库模板</a>，保留第一行表头，每行填写一道题。填好题目、正确答案和干扰项，另存为 UTF-8 编码的 CSV 文件。</p>
+     <p>在单文件版大厅打开「题库」，点「新建 / 导入」，选择「导入表格」。也可以把文件直接拖进题库，核对题目后保存。导入新课件前，记得先备份原有资料。</p>
+    </details>
+    <details>
+     <summary>怎么下五子棋，或者让全班轮流上场？</summary>
+     <p>在大厅选择「娱乐模式」里的「五子棋」，答对题就能落子。上面的<a href="#try">互动小样</a>可以先试一次。</p>
+     <p>全班参与时，选择「团队争霸」里的「团队车轮战」。单文件版可以先到「课堂工具」的「管理分组」中保存固定队，也可以选将时临时组队。</p>
+    </details>
+    <details>
+     <summary>换一台电脑，怎样保留题库和进度？</summary>
+     <p>单文件版改完题库后，按提示保存新的网页文件，再把新文件复制到另一台电脑。使用桌面版时，先退出游戏，再复制包含「游戏文件」的整个文件夹。</p>
+     <p>网页版和桌面版的资料不会自动同步。可以将题库导出为课件，再在另一台电脑导入。分享给其他老师前，请去掉学生姓名、学号等个人信息。</p>
+    </details>
+    <details>
+     <summary>在哪里找桌面版和源码？</summary>
+     <p>前往<a href="https://github.com/HiJiQiMao/star-duel-classroom/releases">版本发布页</a>，按电脑系统选择对应的安装包。桌面版与网页版的版本号可能不同。</p>
+     <p>项目说明、源码和更新记录都在<a href="https://github.com/HiJiQiMao/star-duel-classroom">源码仓库</a>。</p>
+    </details>
+   </section>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap"><span>© HiJiQiMao</span><button class="footerlink" type="button" id="share-page">分享主页</button><a href="https://github.com/HiJiQiMao/star-duel-classroom">源码仓库 ↗</a><a href="#top">回到顶部 ↑</a></div></footer>
+<dialog id="contact-sheet" aria-labelledby="contacttitle">
+ <button id="contact-close" aria-label="关闭"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" aria-hidden="true"><path d="M3 3l10 10m0-10L3 13"/></svg></button>
+ <h2 id="contacttitle">联系作者</h2>
+ <img class="contact-qr" src="assets/wechat-qr.jpg" width="206" height="206" alt="微信二维码">
+ <p class="contact-copy">微信号</p>
+ <div class="wechat-id"><code>Object_Yun</code><button class="pill" id="copy-wechat">复制微信号</button></div>
+ <p role="status" id="contact-notice"></p>
+</dialog>
+<dialog id="sheet" aria-labelledby="sharetitle">
+ <button id="close" aria-label="关闭"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" aria-hidden="true"><path d="M3 3l10 10m0-10L3 13"/></svg></button>
+ <h2 id="sharetitle">分享主页</h2>
+ <img src="assets/share.svg" width="206" height="206" alt="扫码打开 HiJiQiMao 的个人主页">
+ <p id="addr">https://hijiqimao.github.io/</p>
+ <div class="actions"><button class="pill" id="copy">复制链接</button><button class="pill line" id="native" hidden>更多分享</button></div>
+ <p role="status" id="notice"></p>
+</dialog>
+<script>
+const el=id=>document.getElementById(id),sheet=el('sheet'),addr=el('addr').textContent,contactSheet=el('contact-sheet');
+el('contact').onclick=()=>{el('contact-notice').textContent='';contactSheet.showModal()};
+el('contact-close').onclick=()=>contactSheet.close();
+el('share-page').onclick=()=>{el('notice').textContent='';sheet.showModal()};
+el('close').onclick=()=>sheet.close();
+sheet.addEventListener('click',e=>{if(e.target===sheet){const r=sheet.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)sheet.close()}});
+contactSheet.addEventListener('click',e=>{if(e.target===contactSheet){const r=contactSheet.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)contactSheet.close()}});
+el('copy-wechat').onclick=async()=>{try{await navigator.clipboard.writeText('Object_Yun');el('contact-notice').textContent='微信号已复制。'}catch{el('contact-notice').textContent='请长按选中 Object_Yun 复制。'}};
+el('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(addr);el('notice').textContent='链接已复制，可以发给朋友了。'}
+ catch{const s=window.getSelection(),r=document.createRange();r.selectNodeContents(el('addr'));s.removeAllRanges();s.addRange(r);el('notice').textContent='请长按或选中上方网址复制。'}
+};
+if(navigator.share){
+ el('native').hidden=false;
+ el('native').onclick=async()=>{try{await navigator.share({title:'HiJiQiMao · 星穹对决',url:addr})}catch(e){if(e.name!=='AbortError')el('notice').textContent='请复制链接分享。'}};
+}else{el('native').remove()}
+</script>
+</body>
+</html>
