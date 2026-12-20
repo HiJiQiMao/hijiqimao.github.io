@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
 <title>HiJiQiMao · 星穹对决与我的创作</title>
-<meta name="description" content="我是 HiJiQiMao，做游戏、拍短片，也探索人工智能。来试试《星穹对决》，在线对战、下载离线版，或用自己的题库上课。">
+<meta name="description" content="我是 HiJiQiMao，做游戏、拍短片，也探索人工智能。在线试玩《星穹对决》，下载单文件版或获取完整教师版本。">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-<link rel="canonical" href="https://hijiqimao.github.io/">
+<link rel="canonical" href="https://hijiqimao.com/">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://hijiqimao.github.io/">
-<meta property="og:image" content="https://hijiqimao.github.io/assets/hero-doraemon-v2.webp">
+<meta property="og:url" content="https://hijiqimao.com/">
+<meta property="og:image" content="https://hijiqimao.com/assets/hero-doraemon-v2.webp">
 <meta property="og:title" content="HiJiQiMao · 星穹对决">
 <meta property="og:description" content="把课堂变成答题擂台。在线试玩、离线下载和备课教程。">
 <style>
@@ -56,12 +56,15 @@ h2{font-size:clamp(32px,4vw,50px);line-height:1.22;letter-spacing:-.036em;font-w
 .narrow{width:min(100% - 48px,780px);margin:auto}
 .study h2{text-align:center;font-size:clamp(29px,3.5vw,43px)}
 .study .lead{text-align:center;font-size:17px}
-#links{margin-top:40px;display:grid;gap:12px}
+#links{margin-top:40px;display:grid;gap:12px;min-width:0}
 .resource,details{background:white;border-radius:22px}
-.resource{display:flex;gap:22px;align-items:center;justify-content:space-between;padding:26px 30px}
+.resource{display:flex;gap:22px;align-items:center;justify-content:space-between;padding:26px 30px;min-width:0}.resource>div{min-width:0}
 .resource h3{font-size:21px;line-height:1.35;letter-spacing:-.02em}
-.resource p,details p,.fine{font-size:15px;color:var(--muted);line-height:1.8;margin-top:6px}
+.resource p,details p,.fine{font-size:15px;color:var(--muted);line-height:1.8;margin-top:6px}.resource p{overflow-wrap:anywhere}
 .resource .pill{font-size:16px;flex-shrink:0;min-height:44px;padding:11px 20px}
+.resource-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap;flex-shrink:0}
+.resource-actions .pill{white-space:nowrap}
+.clone{display:block;max-width:100%;min-width:0;margin-top:10px;padding:10px 12px;background:#f5f7fb;border-radius:10px;overflow:auto;white-space:nowrap;font-size:13px}
 .fine{text-align:center;font-size:14px;margin-top:15px}
 #guide{margin-top:66px}
 #guide h2{margin-bottom:28px}
@@ -88,7 +91,17 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
 .wechat-id{margin:14px 0 4px;padding:13px 14px 13px 18px;background:#f5f5f7;border-radius:16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .wechat-id code{font:600 18px/1.2 -apple-system,BlinkMacSystemFont,"SF Mono",monospace;letter-spacing:.02em;color:#202124}
 .wechat-id .pill{font-size:14px;min-height:40px;padding:9px 13px;white-space:nowrap}
-@media(max-width:699px){
+.tag{display:inline-block;margin-left:8px;padding:3px 9px;border-radius:999px;background:#eef4ff;color:#1769d2;font-size:12px;line-height:1.35;font-weight:600;vertical-align:middle;letter-spacing:0}
+.support-card{margin-top:42px;padding:30px;border-radius:24px;background:#fff}
+.support-heading{text-align:center}.support-heading h2{font-size:clamp(28px,3.4vw,40px)}.support-heading .lead{margin-top:7px}
+.support-methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.support-method{display:flex;align-items:center;gap:15px;padding:14px;border:1px solid #e4e6eb;border-radius:18px;color:inherit;background:#fbfbfc;transition:background-color .2s,border-color .2s,transform .2s}
+.support-method:hover{text-decoration:none;background:#f4f7fc;border-color:#c9d7ec;transform:translateY(-1px)}
+.support-method img{width:92px;height:92px;flex:0 0 92px;display:block;object-fit:cover;background:#fff;border-radius:13px}
+.support-method span{display:grid;gap:5px}.support-method b{font-size:18px;font-weight:620}.support-method small{color:var(--muted);font-size:13px}
+.copy-clone{font-size:14px!important;padding:9px 14px!important}
+.support-inline{margin-top:26px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;font-size:14px}.support-trigger{display:inline-flex;align-items:center;gap:7px;border:1px solid #d7dbe4;border-radius:999px;padding:10px 18px;background:#fff;color:#1265c8;font-size:15px;font-weight:560;transition:background-color .2s,border-color .2s}.support-trigger:hover{background:#f2f7ff;border-color:#8db7ea}.support-trigger svg{width:17px;height:17px}.donate-sheet{width:min(92vw,520px);padding:40px 24px 26px}.donate-sheet h2{font-size:28px}.donate-lead{margin-top:7px;color:var(--muted);font-size:15px}.donate-methods{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}.donate-method{display:grid;justify-items:center;gap:9px;padding:13px 10px;border:1px solid #e4e6eb;border-radius:18px;color:inherit;background:#fbfbfc}.donate-method:hover{text-decoration:none;background:#f4f7fc;border-color:#c9d7ec}.donate-method img{display:block;width:min(100%,178px);aspect-ratio:1;object-fit:cover;border-radius:13px;background:#fff}.donate-method b{font-size:16px;font-weight:620}.donate-method small{color:var(--muted);font-size:13px}.donate-close{position:absolute;right:14px;top:14px;width:36px;height:36px;background:#f4f4f6;border-radius:50%;display:grid;place-items:center}
+.donate-actions{display:flex;justify-content:center;margin-top:20px}.donate-actions .pill{font-size:15px;min-height:42px;padding:10px 24px}@media(max-width:699px){
  .wrap{width:calc(100% - 32px)}
  .narrow{width:calc(100% - 32px)}
  nav{min-height:52px;font-size:14px}
@@ -114,9 +127,11 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
  .wechat-id{padding:12px;gap:8px}
  .wechat-id code{font-size:16px}
  .wechat-id .pill{font-size:13px;padding-inline:11px}
- .resource p{font-size:15px;margin:6px 0 16px}
+ .resource p{font-size:15px;margin:6px 0 16px;overflow-wrap:anywhere;word-break:break-word}
  .resource .pill{width:100%}
  .resource h3{font-size:19px}
+ .resource-actions{justify-content:stretch}
+ .resource-actions .pill{flex:1 1 100%;text-align:center}
  #guide{margin-top:52px}
  summary{padding:17px 22px;min-height:66px;font-size:17px}
  details p{padding:0 22px 20px;font-size:15px}
@@ -197,8 +212,8 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
   <h2 id="nova">星穹对决 <span>NOVA</span></h2>
   <p class="lead">选好英雄，答对题就能出招。</p>
   <div class="actions">
-   <a class="pill" href="https://hijiqimao.github.io/star-duel-classroom/"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>在线试玩</a>
-   <a class="pill line" href="#download">下载离线版</a>
+   <a class="pill" href="star-duel-classroom/play/"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>在线试玩</a>
+   <a class="pill line" href="#download">下载游戏</a>
   </div>
  </section>
  <section class="wrap demo" aria-labelledby="try">
@@ -295,76 +310,90 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
  </section>
  <section class="study" id="download" aria-labelledby="materials">
   <div class="narrow">
-   <h2 id="materials">带进教室，离线也能玩。</h2>
-   <p class="lead">建议课前用电脑下载，拷到教室就能开一局。</p>
+   <h2 id="materials">在线试玩，下载备用。</h2>
+   <p class="lead">先在线试玩，需要保存时，再选择单文件或完整版本。</p>
    <div id="links">
     <article class="resource">
-     <div><h3>星穹对决 · 单文件版</h3><p>版本 5.5.0 · 约 58 MB<br>用浏览器打开下载的网页文件，无需安装。</p></div>
-     <a class="pill" href="https://hijiqimao.github.io/star-duel-classroom/index.html" download="星穹对决-NOVA-5.5.0.html">下载离线版</a>
+     <div><h3>网盘下载 <span class="tag">完整版本</span></h3><p>含教师合集、Windows 版本、离线版和教师图解手册。具体文件以网盘内《版本说明》为准。提取码：6666。</p></div>
+     <div class="resource-actions"><a class="pill" href="https://pan.baidu.com/s/1aiUI7GaaedplgDxpKyB0nw" target="_blank" rel="noopener">打开网盘</a></div>
     </article>
     <article class="resource">
-     <div><h3>备课题库模板</h3><p>用表格软件替换示例题，在游戏里导入自己的题库。</p></div>
-     <a class="pill line" href="assets/quiz.csv" download="题库模板.csv">下载模板</a>
+     <div><h3>本站下载 <span class="tag">单文件版</span></h3><p>星穹对决 NOVA 5.6.0 · 约 58 MB<br>一个 HTML 文件，下载后用 Chrome 或 Edge 打开。本站下载可能会有延迟，推荐使用网盘下载。</p></div>
+     <div class="resource-actions"><a class="pill line" href="star-duel-classroom/index.html" download="星穹对决-NOVA-5.6.0-离线版.html">下载单文件</a></div>
+    </article>
+    <article class="resource">
+     <div><h3>源码在哪里？</h3><p>想发给 AI 继续修改，或自己二次开发，先克隆仓库。</p><code class="clone">git clone https://github.com/HiJiQiMao/star-duel-classroom.git</code></div>
+     <div class="resource-actions"><button class="pill line copy-clone" type="button">复制命令</button><a class="pill line" href="https://github.com/HiJiQiMao/star-duel-classroom" target="_blank" rel="noopener">打开仓库</a></div>
     </article>
    </div>
-   <p class="fine">微信里下载不了？点右上角，选择在浏览器中打开。</p>
+   <div class="support-inline" id="support">
+    <button class="support-trigger" id="support-trigger" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.7c0 5.2-8.8 10.2-8.8 10.2S3.2 13.9 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z"/></svg>赞赏作者</button>
+   </div>
    <section id="guide" aria-labelledby="manual">
-    <h2 id="manual">使用手册</h2>
+    <h2 id="manual">使用说明</h2>
     <details>
-     <summary>第一次玩，怎么开始一场对决？</summary>
-     <p>点<a href="https://hijiqimao.github.io/star-duel-classroom/">在线试玩</a>，等游戏加载完，选择「进入游戏」里的「经典对决」。双方选好英雄后开始答题。每累计答对三题，英雄就会释放一次大招。</p>
-     <p>想先熟悉操作，可以在封面点「演武场」试招。课堂上如果误判了上一题，点「暂停」里的「撤回上题」即可恢复分数和能量。</p>
+     <summary>怎么开始玩？</summary>
+     <p>点击上方「在线试玩」，等加载完成后进入游戏，选择「经典对决」即可开始。答对题目后，英雄会出招。</p>
     </details>
     <details>
-     <summary>怎么用自己的题目上课？</summary>
-     <p>先<a href="assets/quiz.csv" download="题库模板.csv">下载题库模板</a>，保留第一行表头，每行填写一道题。填好题目、正确答案和干扰项，另存为 UTF-8 编码的 CSV 文件。</p>
-     <p>在单文件版大厅打开「题库」，点「新建 / 导入」，选择「导入表格」。也可以把文件直接拖进题库，核对题目后保存。导入新课件前，记得先备份原有资料。</p>
+     <summary>怎么下载？</summary>
+     <p>本站提供 5.6.0 单文件版，网盘提供完整版本。单文件下载后用 Chrome 或 Edge 打开，不需要安装。网盘提取码是 <b>6666</b>。</p>
+     <p>微信里打不开时，点右上角，选择「在浏览器中打开」。</p>
     </details>
     <details>
-     <summary>怎么下五子棋，或者让全班轮流上场？</summary>
-     <p>在大厅选择「娱乐模式」里的「五子棋」，答对题就能落子。上面的<a href="#try">互动小样</a>可以先试一次。</p>
-     <p>全班参与时，选择「团队争霸」里的「团队车轮战」。单文件版可以先到「课堂工具」的「管理分组」中保存固定队，也可以选将时临时组队。</p>
+     <summary>源码在哪里？</summary>
+     <p>源码在 <a href="https://github.com/HiJiQiMao/star-duel-classroom" target="_blank" rel="noopener">GitHub 仓库</a>。想发给 AI 继续修改，可以复制这条命令：</p>
+     <code class="clone">git clone https://github.com/HiJiQiMao/star-duel-classroom.git</code>
     </details>
     <details>
-     <summary>换一台电脑，怎样保留题库和进度？</summary>
-     <p>单文件版改完题库后，按提示保存新的网页文件，再把新文件复制到另一台电脑。使用桌面版时，先退出游戏，再复制包含「游戏文件」的整个文件夹。</p>
-     <p>网页版和桌面版的资料不会自动同步。可以将题库导出为课件，再在另一台电脑导入。分享给其他老师前，请去掉学生姓名、学号等个人信息。</p>
-    </details>
-    <details>
-     <summary>在哪里找桌面版和源码？</summary>
-     <p>前往<a href="https://github.com/HiJiQiMao/star-duel-classroom/releases">版本发布页</a>，按电脑系统选择对应的安装包。桌面版与网页版的版本号可能不同。</p>
-     <p>项目说明、源码和更新记录都在<a href="https://github.com/HiJiQiMao/star-duel-classroom">源码仓库</a>。</p>
+     <summary>教师图解手册在哪里？</summary>
+     <p>主页已提供<a href="manual/" target="_blank" rel="noopener">在线手册</a>，完整教师合集和版本说明请从百度网盘获取。</p>
     </details>
    </section>
   </div>
  </section>
 </main>
-<footer><div class="wrap"><span>© HiJiQiMao</span><button class="footerlink" type="button" id="share-page">分享主页</button><a href="https://github.com/HiJiQiMao/star-duel-classroom">源码仓库 ↗</a><a href="#top">回到顶部 ↑</a></div></footer>
+<footer><div class="wrap"><span>© HiJiQiMao</span><a href="https://github.com/HiJiQiMao/star-duel-classroom">源码仓库 ↗</a><a href="#top">回到顶部 ↑</a></div></footer>
 <dialog id="contact-sheet" aria-labelledby="contacttitle">
  <button id="contact-close" aria-label="关闭"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" aria-hidden="true"><path d="M3 3l10 10m0-10L3 13"/></svg></button>
  <h2 id="contacttitle">联系作者</h2>
  <img class="contact-qr" src="assets/wechat-qr.jpg" width="206" height="206" alt="微信二维码">
- <p class="contact-copy">微信号</p>
+ <p class="contact-copy">微信号 Object_Yun，欢迎添加微信交流</p>
  <div class="wechat-id"><code>Object_Yun</code><button class="pill" id="copy-wechat">复制微信号</button></div>
  <p role="status" id="contact-notice"></p>
+</dialog>
+<dialog id="donate-sheet" class="donate-sheet" aria-labelledby="donatetitle">
+ <button class="donate-close" id="donate-close" aria-label="关闭"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" aria-hidden="true"><path d="M3 3l10 10m0-10L3 13"/></svg></button>
+ <h2 id="donatetitle">赞赏作者</h2>
+ <p class="donate-lead">如果这个项目对你有帮助，欢迎支持一下。</p>
+ <div class="donate-methods">
+  <a class="donate-method" href="assets/alipay-qr.jpg" target="_blank" rel="noopener"><img src="assets/alipay-qr.jpg" alt="支付宝赞赏二维码"><span><b>支付宝</b><small>扫码支持作者</small></span></a>
+  <a class="donate-method" href="assets/wechat-pay-qr.jpg" target="_blank" rel="noopener"><img src="assets/wechat-pay-qr.jpg" alt="微信赞赏二维码"><span><b>微信支付</b><small>扫码支持作者</small></span></a>
+ </div>
+ <div class="donate-actions"><button class="pill line" id="donate-contact" type="button">联系作者</button></div>
 </dialog>
 <dialog id="sheet" aria-labelledby="sharetitle">
  <button id="close" aria-label="关闭"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" aria-hidden="true"><path d="M3 3l10 10m0-10L3 13"/></svg></button>
  <h2 id="sharetitle">分享主页</h2>
  <img src="assets/share.svg" width="206" height="206" alt="扫码打开 HiJiQiMao 的个人主页">
- <p id="addr">https://hijiqimao.github.io/</p>
+ <p id="addr">https://hijiqimao.com/</p>
  <div class="actions"><button class="pill" id="copy">复制链接</button><button class="pill line" id="native" hidden>更多分享</button></div>
  <p role="status" id="notice"></p>
 </dialog>
 <script>
-const el=id=>document.getElementById(id),sheet=el('sheet'),addr=el('addr').textContent,contactSheet=el('contact-sheet');
+const el=id=>document.getElementById(id),sheet=el('sheet'),addr=el('addr').textContent,contactSheet=el('contact-sheet'),donateSheet=el('donate-sheet');
 el('contact').onclick=()=>{el('contact-notice').textContent='';contactSheet.showModal()};
 el('contact-close').onclick=()=>contactSheet.close();
-el('share-page').onclick=()=>{el('notice').textContent='';sheet.showModal()};
+const openDonate=()=>donateSheet.showModal();
+el('support-trigger').onclick=openDonate;
+el('donate-close').onclick=()=>donateSheet.close();
+el('donate-contact').onclick=()=>{donateSheet.close();el('contact-notice').textContent='';contactSheet.showModal()};
 el('close').onclick=()=>sheet.close();
 sheet.addEventListener('click',e=>{if(e.target===sheet){const r=sheet.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)sheet.close()}});
 contactSheet.addEventListener('click',e=>{if(e.target===contactSheet){const r=contactSheet.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)contactSheet.close()}});
+donateSheet.addEventListener('click',e=>{if(e.target===donateSheet){const r=donateSheet.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)donateSheet.close()}});
 el('copy-wechat').onclick=async()=>{try{await navigator.clipboard.writeText('Object_Yun');el('contact-notice').textContent='微信号已复制。'}catch{el('contact-notice').textContent='请长按选中 Object_Yun 复制。'}};
+document.querySelector('.copy-clone')?.addEventListener('click',async()=>{const value='git clone https://github.com/HiJiQiMao/star-duel-classroom.git';try{await navigator.clipboard.writeText(value);document.querySelector('.copy-clone').textContent='已复制'}catch{}});
 el('copy').onclick=async()=>{
  try{await navigator.clipboard.writeText(addr);el('notice').textContent='链接已复制，可以发给朋友了。'}
  catch{const s=window.getSelection(),r=document.createRange();r.selectNodeContents(el('addr'));s.removeAllRanges();s.addRange(r);el('notice').textContent='请长按或选中上方网址复制。'}
