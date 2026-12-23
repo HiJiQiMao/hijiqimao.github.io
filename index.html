@@ -179,6 +179,13 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
 .nx .nx-slot.filled{color:#165ac4;background:#fff;border:1px solid white;box-shadow:0 8px 20px #3b5a9221;font-weight:600}
 .nx .nx-slot span{color:inherit;font-size:15px;font-weight:600}
 @media(hover:hover){.nx .nx-answer:not([aria-disabled=true]):hover{box-shadow:inset 0 0 0 1px #4384ea99}.nx .nx-place:enabled:hover:before{background:#3e78d552}}
+/* classroom game carousel */
+.games{padding:clamp(48px,6vw,82px) 0 clamp(58px,7vw,94px);background:#fff}
+.games-head{position:relative;text-align:center;margin-bottom:28px}.games-head .eyebrow{color:#1769d2;font-size:14px;font-weight:650;letter-spacing:.08em;margin-bottom:8px}.games-head h2{font-size:clamp(34px,4.2vw,50px)}.games-head .lead{margin:10px auto 0;text-align:center}.game-carousel{position:relative;overflow:hidden}.game-slides{position:relative;min-height:430px}.game-slide{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:stretch;gap:clamp(26px,5vw,72px);padding:clamp(26px,4vw,46px);border:1px solid #e7ebf3;border-radius:30px;background:linear-gradient(122deg,#f7f9fd,#eef4ff);box-shadow:0 16px 50px #2d5ca30e;opacity:0;visibility:hidden;position:absolute;inset:0;transform:translateX(22px);transition:opacity .35s ease,transform .35s ease,visibility .35s}.game-slide.is-active{opacity:1;visibility:visible;position:relative;transform:translateX(0)}
+.game-art{position:relative;min-height:340px;border-radius:23px;overflow:hidden;box-shadow:0 16px 35px #21355a20;background:#eef3fb}.game-cover{display:block;width:100%;height:100%;min-height:340px;object-fit:cover;object-position:center;border-radius:inherit}
+.game-copy{align-self:center;min-width:0;max-width:430px}.game-label{display:flex;align-items:center;gap:8px;color:#2267bd;font-size:14px;font-weight:650;letter-spacing:.04em}.game-dot{width:9px;height:9px;border-radius:50%;background:#2b82ee;box-shadow:0 0 0 5px #2b82ee1c}.flight-dot{background:#16a4be;box-shadow:0 0 0 5px #16a4be1c}.game-copy h3{margin-top:14px;font-size:clamp(28px,3.3vw,43px);line-height:1.2;letter-spacing:-.04em}.game-copy h3 em{font-style:normal;font-size:.62em;letter-spacing:.08em;color:#71809a;margin-left:5px}.game-copy>p{margin-top:16px;color:#5c6575;font-size:16px;line-height:1.85}.game-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.game-actions .pill{font-size:15px;min-height:44px;padding:11px 19px}.flight-pill{background:#087eaa}.flight-pill:hover{background:#099bc9}.game-dots{display:flex;justify-content:center;gap:8px;margin-top:18px}.game-dot-btn{width:28px;height:5px;border-radius:99px;background:#dbe2ed;transition:background-color .2s,width .2s}.game-dot-btn.is-active{width:44px;background:#1769d2}
+@media(max-width:699px){.games{padding-top:44px}.games-head{margin-bottom:22px}.games-head .lead{font-size:15px;line-height:1.6}game-slides{min-height:0}.game-slide{grid-template-columns:1fr;gap:22px;padding:16px;border-radius:24px}.game-art{min-height:220px}.game-cover{min-height:220px}.game-copy{padding:0 5px 8px}.game-copy h3{font-size:30px}.game-copy>p{font-size:15px;line-height:1.7}.game-actions .pill{flex:1 1 auto}}
+
 @media(max-width:699px){
  .nx .nx-stage{grid-template-columns:1fr;gap:14px;padding:18px clamp(12px,5vw,28px) 36px;border-radius:24px}
  .nx .nx-switch{margin-bottom:16px}.nx .nx-switch button{font-size:14px}
@@ -197,7 +204,7 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
  <nav class="wrap" aria-label="主导航">
   <a href="#top" class="brand" aria-label="HiJiQiMao 首页">HiJiQiMao<span aria-hidden="true"></span></a>
   <div class="navlinks">
-   <a href="#game">星穹对决</a><a href="#download">下载</a><a href="#guide">使用手册</a>
+   <a href="#game">星穹教育</a><a href="#download">下载</a><a href="#guide">使用手册</a>
    <button class="share" id="contact" aria-haspopup="dialog"><svg viewBox="0 0 21 21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 10.1a7.6 7.6 0 0 1-7.7 7.6c-1.3 0-2.6-.3-3.7-.9L2.8 18l1.1-3.4a7.5 7.5 0 1 1 13.9-4.5Z"/><path d="M7.1 9.8h.1m3.3 0h.1m3.3 0h.1"/></svg>联系作者</button>
   </div>
  </nav>
@@ -208,123 +215,26 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
   <p class="byline"><span>做游戏，拍短片，探索人工智能。</span></p>
   <img class="heroimage" src="assets/hero-doraemon-v2.webp" fetchpriority="high" width="1774" height="887" alt="哆啦A梦在白色留白中戴着竹蜻蜓飞来">
  </section>
- <section class="wrap" id="game" aria-labelledby="nova">
-  <h2 id="nova">星穹对决 <span>NOVA</span></h2>
-  <p class="lead">选好英雄，答对题就能出招。</p>
-  <div class="actions">
-   <a class="pill" href="play/"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>在线试玩</a>
-   <a class="pill line" href="#download">下载游戏</a>
+ <section class="games" id="game" aria-labelledby="games-title">
+  <div class="wrap games-head"><div><p class="eyebrow">星穹教育 · 互动课堂</p><h2 id="games-title">游戏</h2><p class="lead">两款课堂游戏，选择一个，打开即玩。</p></div></div>
+  <div class="wrap game-carousel" data-game-carousel tabindex="0" aria-roledescription="轮播">
+   <div class="game-slides">
+    <article class="game-slide is-active" data-game-slide aria-label="第 1 个游戏，共 2 个"><div class="game-art duel-art"><img class="game-cover" src="assets/cover-duel-start.png" alt="星穹对决开始页面" loading="eager"></div><div class="game-copy"><div class="game-label"><span class="game-dot duel-dot"></span>课堂对战 · 答题出招</div><h3>星穹对决 <em>NOVA</em></h3><p>把知识题变成一场轻量对决，答对题目就能出招，适合投屏和课堂热身。</p><div class="game-actions"><a class="pill" href="play/" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>直接试玩</a></div></div></article>
+    <article class="game-slide" data-game-slide aria-label="第 2 个游戏，共 2 个" aria-hidden="true"><div class="game-art flight-art"><img class="game-cover" src="assets/cover-starfighter-latest.png" alt="星穹战机最新游戏画面" loading="lazy"></div><div class="game-copy"><div class="game-label"><span class="game-dot flight-dot"></span>课堂飞行 · 答题闯关</div><h3>星穹战机 <em>SUNCHASE</em></h3><p>驾驶战机穿过星轨，把每一道题变成一次推进，适合竞速、闯关和全班挑战。</p><div class="game-actions"><a class="pill flight-pill" href="starfighter/" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>直接试玩</a></div></div></article>
+   </div><div class="game-dots" role="tablist" aria-label="选择游戏"><button class="game-dot-btn is-active" type="button" role="tab" aria-selected="true" aria-label="星穹对决" data-slide-to="0"></button><button class="game-dot-btn" type="button" role="tab" aria-selected="false" aria-label="星穹战机" data-slide-to="1"></button></div>
   </div>
  </section>
- <section class="wrap demo" aria-labelledby="try">
-  <h3 class="intro" id="try">先来一道？</h3>
-  <div class="nx" aria-label="课堂玩法体验" role="group">
-  <div class="nx-switch" role="group" aria-label="选择玩法">
-    <button type="button" aria-pressed="true">答题五子棋</button>
-    <button type="button" aria-pressed="false">图片题</button>
-    <button type="button" aria-pressed="false">排序题</button>
-  </div>
-  <div class="nx-stage">
-    <div class="nx-ask">
-      <div class="nx-line"><span class="nx-kind"></span><button class="nx-reset" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7"/></svg>重试</button></div>
-      <h3 class="nx-title"></h3>
-      <div class="nx-answers"></div>
-      <p class="nx-info" role="status" aria-live="polite"></p>
-    </div>
-    <div class="nx-view"></div>
-  </div>
-</div>
-<script>
-(()=>{
-  const root=document.currentScript.previousElementSibling;
-  const get=k=>root.querySelector('.nx-'+k);
-  const tabs=[...get('switch').children], view=get('view'), answers=get('answers'), info=get('info');
-  const data=[
-    ['语文 · 答题落子','“春眠不觉晓”出自哪首诗？',['《静夜思》','《春晓》','《春夜喜雨》'],'答对就能落一颗黑子。'],
-    ['数学 · 看图选一选','蓝色部分占整个圆的几分之几？',['八分之三','八分之五','四分之三'],'每一块扇形的面积都相等。'],
-    ['历史 · 按顺序点击','按从早到晚的顺序排列朝代。',['唐朝','明朝','汉朝'],'依次点选，选满三个自动判分。']
-  ];
-  let mode=0,done=false,order=[];
-  const tell=(s,ok=false)=>{info.textContent=s;info.dataset.ok=ok};
-  function board(){
-    view.innerHTML='<div class="nx-board" role="group" aria-label="七行七列五子棋盘，黑棋在第4行第2、3、5、6列"></div>';
-    const grid=get('board');
-    for(let i=0;i<49;i++){
-      const color=[10,16,22,23,25,26].includes(i)?'black':[9,17,18,29,32,39].includes(i)?'white':'';
-      const b=document.createElement('button');
-      b.type='button';b.disabled=true;b.className='nx-place '+color;
-      b.setAttribute('aria-label','第'+(Math.floor(i/7)+1)+'行第'+(i%7+1)+'列，'+(color==='black'?'黑棋':color==='white'?'白棋':'空位'));
-      b.onclick=()=>{
-        grid.querySelector('.miss')?.classList.remove('miss');
-        if(i!==24){b.classList.add('miss');tell('再想想，哪一行还差一颗黑子？');return}
-        b.classList.add('black');b.setAttribute('aria-label','第4行第4列，黑棋');
-        for(const c of grid.children)c.disabled=true;
-        for(let j=22;j<=26;j++)grid.children[j].classList.add('win');
-        tell('五子连成一线，你赢了！',true);
-      };
-      grid.append(b);
-    }
-  }
-  function pie(){
-    let svg='<svg class="nx-pie" viewBox="0 0 220 220" role="img" aria-label="一个圆平均分成八份，三份涂成蓝色"><circle cx="110" cy="115" r="102" fill="#b7c8e2"/>';
-    for(let i=0;i<8;i++)svg+='<path d="M110 110V8A102 102 0 0 1 182.125 37.875Z" transform="rotate('+i*45+' 110 110)" fill="'+(i<3?'#1873ec':'#f8fbff')+'" stroke="#d3e1f5" stroke-width="2.5" stroke-linejoin="round"/>';
-    view.innerHTML=svg+'</svg>';
-  }
-  function slots(){
-    view.innerHTML='<div class="nx-order">'+[0,1,2].map((_,i)=>'<div class="nx-slot '+(i<order.length?'filled':'')+'"><span>'+(i+1)+'</span>'+(i<order.length?data[2][2][order[i]]:'待选择')+'</div>').join('')+'</div>';
-  }
-  function choose(i,b){
-    if(done)return;
-    if(mode===2){
-      if(order.includes(i))return;
-      order.push(i);b.classList.add('chosen');b.setAttribute('aria-disabled','true');b.firstChild.textContent=order.length;slots();
-      if(order.length<3){tell('还需选择 '+(3-order.length)+' 个朝代。');return}
-      done=true;
-      const ok=order.join('')==='201';
-      tell(ok?'答对了！汉朝、唐朝、明朝。':'正确顺序是汉朝、唐朝、明朝。点「重试」再排一次。',ok);
-      return;
-    }
-    if(i!==(mode===0?1:0)){b.classList.add('bad');tell(mode===0?'再试一次。这是孟浩然写的诗。':'再数一数，蓝色有几块？');return}
-    done=true;
-    for(const c of answers.children){c.classList.remove('bad');c.setAttribute('aria-disabled','true')}
-    b.classList.add('good');
-    if(mode===1){tell('答对了！八等份里有三份是蓝色。',true);return}
-    for(const c of get('board').children)if(!c.classList.contains('black')&&!c.classList.contains('white'))c.disabled=false;
-    tell('答对了！点棋盘的空位，把五颗黑子连成一线。',true);
-  }
-  function show(i){
-    mode=i;done=false;order=[];tabs.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
-    const [kind,title,options,hint]=data[i];
-    get('kind').textContent=kind;get('title').textContent=title;tell(hint);
-    answers.textContent='';view.classList.toggle('nx-grid',!i);
-    [board,pie,slots][i]();
-    options.forEach((text,j)=>{
-      const b=document.createElement('button');b.type='button';b.className='nx-answer';
-      b.innerHTML='<span aria-hidden="true">'+(i===2?'＋':String(j+1))+'</span>'+text;
-      b.onclick=()=>choose(j,b);answers.append(b);
-    });
-  }
-  tabs.forEach((b,i)=>b.onclick=()=>show(i));get('reset').onclick=()=>show(mode);show(0);
-})();
-</script>
- </section>
+ <script>
+ (()=>{const c=document.querySelector('[data-game-carousel]');if(!c)return;const s=[...c.querySelectorAll('[data-game-slide]')],d=[...c.querySelectorAll('.game-dot-btn')];let i=0,t;function show(x,auto=true){i=(x+s.length)%s.length;s.forEach((v,j)=>{const on=j===i;v.classList.toggle('is-active',on);v.setAttribute('aria-hidden',String(!on))});d.forEach((v,j)=>{const on=j===i;v.classList.toggle('is-active',on);v.setAttribute('aria-selected',String(on))});if(auto)restart()}function restart(){clearTimeout(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setTimeout(()=>show(i+1),7000)}function pause(){clearTimeout(t)}c.querySelectorAll('[data-slide-to]').forEach(v=>v.onclick=()=>show(+v.dataset.slideTo));c.onmouseenter=pause;c.onmouseleave=restart;c.onfocusin=pause;c.onfocusout=e=>{if(!c.contains(e.relatedTarget))restart()};c.onkeydown=e=>{if(e.key==='ArrowLeft'){e.preventDefault();show(i-1)}if(e.key==='ArrowRight'){e.preventDefault();show(i+1)}};show(0)})();
+ </script>
+
  <section class="study" id="download" aria-labelledby="materials">
   <div class="narrow">
-   <h2 id="materials">在线试玩，下载备用。</h2>
-   <p class="lead">先在线试玩，需要保存时，再选择单文件或完整版本。</p>
+   <h2 id="materials">网盘下载</h2>
+   <p class="lead">两个游戏和教师资料统一放在网盘里，打开即可保存。</p>
    <div id="links">
-    <article class="resource">
-     <div><h3>网盘下载 <span class="tag">完整版本</span></h3><p>含教师合集、Windows 版本、离线版和教师图解手册。具体文件以网盘内《版本说明》为准。提取码：6666。</p></div>
-     <div class="resource-actions"><a class="pill" href="https://pan.baidu.com/s/1aiUI7GaaedplgDxpKyB0nw" target="_blank" rel="noopener">打开网盘</a></div>
-    </article>
-    <article class="resource">
-     <div><h3>本站下载 <span class="tag">单文件版</span></h3><p>星穹对决 NOVA 5.6.0 · 约 58 MB<br>一个 HTML 文件，下载后用 Chrome 或 Edge 打开。本站下载可能会有延迟，推荐使用网盘下载。</p></div>
-     <div class="resource-actions"><a class="pill line" href="star-duel-classroom/index.html" download="星穹对决-NOVA-5.6.0-离线版.html">下载单文件</a></div>
-    </article>
-    <article class="resource">
-     <div><h3>源码在哪里？</h3><p>想发给 AI 继续修改，或自己二次开发，先克隆仓库。</p><code class="clone">git clone https://github.com/HiJiQiMao/star-duel-classroom.git</code></div>
-     <div class="resource-actions"><button class="pill line copy-clone" type="button">复制命令</button><a class="pill line" href="https://github.com/HiJiQiMao/star-duel-classroom" target="_blank" rel="noopener">打开仓库</a></div>
-    </article>
+    <article class="resource"><div><h3>百度网盘 <span class="tag">完整版本</span></h3><p>星穹教育教师合集、Windows 版本、离线版和教师资料。提取码：6666。</p></div><div class="resource-actions"><a class="pill" href="https://pan.baidu.com/s/1S8qDi0lTXXcqK1nEqhVacQ?pwd=6666" target="_blank" rel="noopener">打开百度网盘</a></div></article>
+    <article class="resource"><div><h3>夸克网盘 <span class="tag">完整版本</span></h3><p>两个游戏和课堂资料的完整版本，下载后按网盘内《版本说明》使用。提取码：4pTB。</p></div><div class="resource-actions"><a class="pill line" href="https://pan.quark.cn/s/f85997732fec?pwd=4pTB" target="_blank" rel="noopener">打开夸克网盘</a></div></article>
    </div>
    <div class="support-inline" id="support">
     <button class="support-trigger" id="support-trigger" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.7c0 5.2-8.8 10.2-8.8 10.2S3.2 13.9 3.2 8.7A4.7 4.7 0 0 1 12 6.1a4.7 4.7 0 0 1 8.8 2.6Z"/></svg>赞赏作者</button>
