@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#ffffff">
-<title>HiJiQiMao · 星穹对决与我的创作</title>
-<meta name="description" content="我是 HiJiQiMao，做游戏、拍短片，也探索人工智能。在线试玩《星穹对决》，下载单文件版或获取完整教师版本。">
+<title>HiJiQiMao · 星穹对决与星穹战机</title>
+<meta name="description" content="我是 HiJiQiMao，做游戏、拍短片，也探索人工智能。在线试玩《星穹对决》和《星穹战机》，下载单文件版或获取完整教师版本。">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="canonical" href="https://hijiqimao.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hijiqimao.github.io/">
 <meta property="og:image" content="https://hijiqimao.github.io/assets/hero-doraemon-v2.webp">
-<meta property="og:title" content="HiJiQiMao · 星穹对决">
-<meta property="og:description" content="把课堂变成答题擂台。在线试玩、离线下载和备课教程。">
+<meta property="og:title" content="HiJiQiMao · 星穹对决与星穹战机">
+<meta property="og:description" content="答题对战，或驾驶战机出击。两款课堂游戏均可在线试玩、下载离线版。">
 <style>
 :root{--blue:#06c;--ink:#191b22;--muted:#5c616d;--line:#dcdfe6;--ice:#f5f5f7;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;color:var(--ink);scroll-padding-top:74px;scroll-behavior:smooth;background:white}
 *{box-sizing:border-box}
@@ -40,7 +40,8 @@ h1{font-size:clamp(58px,7.6vw,96px);line-height:1.09;letter-spacing:-.058em;font
 .heroimage{width:min(95%,85vh,800px);display:block;margin:clamp(18px,3.3vh,40px) auto 0;height:auto}
 #game{text-align:center;padding-top:clamp(16px,2.8vh,34px)}
 h2{font-size:clamp(32px,4vw,50px);line-height:1.22;letter-spacing:-.036em;font-weight:680}
-#game h2 span{font-size:.92em;letter-spacing:-.05em}
+#starfighter{text-align:center;padding-top:clamp(48px,6vw,76px)}
+#starfighter h2 span,#game h2 span{font-size:.92em;letter-spacing:-.05em}
 .lead{font-size:clamp(17px,1.75vw,21px);margin:10px auto 0;color:var(--muted)}
 .actions{justify-content:center;gap:14px;flex-wrap:wrap;margin-top:23px}
 .pill{gap:8px;justify-content:center;border-radius:90px;background:#066ad8;color:#fff;font-size:17px;font-weight:500;line-height:1.25;min-height:48px;padding:12px 24px;transition:background-color .2s}
@@ -112,7 +113,7 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
  .byline{font-size:clamp(17px,4.6vw,23px);margin-top:10px}
  .heroimage{width:100%;margin-top:29px}
  #game{padding-top:30px}
- #game h2{font-size:clamp(28px,8vw,39px)}
+ #game h2,#starfighter h2{font-size:clamp(28px,8vw,39px)}
  .lead{margin-top:8px;font-size:16px}
  .actions{margin-top:20px;gap:12px}
  .pill{min-height:46px;font-size:16px;padding:11px 20px}
@@ -138,6 +139,14 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
  footer .wrap{font-size:13px;gap:12px}
 }
 @media(max-width:359px){.navlinks{gap:14px;font-size:13px}.pill{font-size:15px;padding-inline:15px}.share svg{display:none}.lead{font-size:15px}}
+@media(max-width:540px){
+ nav.wrap{justify-content:center}
+ nav .brand{display:none}
+ .navlinks{width:100%;justify-content:space-between;gap:0;white-space:nowrap}
+ .navlinks a,.navlinks button{min-width:40px;text-align:center}
+ .share svg{display:none}
+}
+@media(max-width:340px){nav.wrap{width:calc(100% - 20px)}.navlinks{font-size:12px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
 
 .nx{color:#18191e;margin:30px auto 0;line-height:1.5;letter-spacing:0;text-align:left}
@@ -197,7 +206,7 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
  <nav class="wrap" aria-label="主导航">
   <a href="#top" class="brand" aria-label="HiJiQiMao 首页">HiJiQiMao<span aria-hidden="true"></span></a>
   <div class="navlinks">
-   <a href="#game">星穹对决</a><a href="#download">下载</a><a href="#guide">使用手册</a>
+   <a href="#game">星穹对决</a><a href="#starfighter">星穹战机</a><a href="#download">下载</a><a href="#guide">使用手册</a>
    <button class="share" id="contact" aria-haspopup="dialog"><svg viewBox="0 0 21 21" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 10.1a7.6 7.6 0 0 1-7.7 7.6c-1.3 0-2.6-.3-3.7-.9L2.8 18l1.1-3.4a7.5 7.5 0 1 1 13.9-4.5Z"/><path d="M7.1 9.8h.1m3.3 0h.1m3.3 0h.1"/></svg>联系作者</button>
   </div>
  </nav>
@@ -214,6 +223,14 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
   <div class="actions">
    <a class="pill" href="play/"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>在线试玩</a>
    <a class="pill line" href="#download">下载游戏</a>
+  </div>
+ </section>
+ <section class="wrap" id="starfighter" aria-labelledby="starfighter-title">
+  <h2 id="starfighter-title">星穹战机 <span>1.0</span></h2>
+  <p class="lead">答对题目，强化战机，挑战世界母舰。</p>
+  <div class="actions">
+   <a class="pill" href="starfighter/" aria-label="在线开始星穹战机"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>在线开始</a>
+   <a class="pill line" href="starfighter/index.html" download="星穹战机-1.0.0-离线版.html" aria-label="下载星穹战机离线版 HTML">下载离线版</a>
   </div>
  </section>
  <section class="wrap demo" aria-labelledby="try">
@@ -314,15 +331,19 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
    <p class="lead">先在线试玩，需要保存时，再选择单文件或完整版本。</p>
    <div id="links">
     <article class="resource">
-     <div><h3>网盘下载 <span class="tag">完整版本</span></h3><p>含教师合集、Windows 版本、离线版和教师图解手册。具体文件以网盘内《版本说明》为准。提取码：6666。</p></div>
+     <div><h3>星穹战机 1.0 <span class="tag">离线版</span></h3><p>HTML 约 9.4 MB，内含题库和配乐。用 Chrome 或 Edge 打开，点击右上角「劲爆」播放《破云追击》。</p></div>
+     <div class="resource-actions"><a class="pill line" href="starfighter/index.html" download="星穹战机-1.0.0-离线版.html">下载 HTML</a></div>
+    </article>
+    <article class="resource">
+     <div><h3>星穹对决 · 网盘下载 <span class="tag">完整版本</span></h3><p>含教师合集、Windows 版本、离线版和教师图解手册。具体文件以网盘内《版本说明》为准。提取码：6666。</p></div>
      <div class="resource-actions"><a class="pill" href="https://pan.baidu.com/s/1aiUI7GaaedplgDxpKyB0nw" target="_blank" rel="noopener">打开网盘</a></div>
     </article>
     <article class="resource">
-     <div><h3>本站下载 <span class="tag">单文件版</span></h3><p>星穹对决 NOVA 5.6.0 · 约 58 MB<br>一个 HTML 文件，下载后用 Chrome 或 Edge 打开。本站下载可能会有延迟，推荐使用网盘下载。</p></div>
+     <div><h3>星穹对决 · 本站下载 <span class="tag">单文件版</span></h3><p>星穹对决 NOVA 5.6.0 · 约 58 MB<br>一个 HTML 文件，下载后用 Chrome 或 Edge 打开。本站下载可能会有延迟，推荐使用网盘下载。</p></div>
      <div class="resource-actions"><a class="pill line" href="star-duel-classroom/index.html" download="星穹对决-NOVA-5.6.0-离线版.html">下载单文件</a></div>
     </article>
     <article class="resource">
-     <div><h3>源码在哪里？</h3><p>想发给 AI 继续修改，或自己二次开发，先克隆仓库。</p><code class="clone">git clone https://github.com/HiJiQiMao/star-duel-classroom.git</code></div>
+     <div><h3>星穹对决源码</h3><p>想发给 AI 继续修改，或自己二次开发，先克隆仓库。</p><code class="clone">git clone https://github.com/HiJiQiMao/star-duel-classroom.git</code></div>
      <div class="resource-actions"><button class="pill line copy-clone" type="button">复制命令</button><a class="pill line" href="https://github.com/HiJiQiMao/star-duel-classroom" target="_blank" rel="noopener">打开仓库</a></div>
     </article>
    </div>
@@ -333,27 +354,27 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
     <h2 id="manual">使用说明</h2>
     <details>
      <summary>怎么开始玩？</summary>
-     <p>点击上方「在线试玩」，等加载完成后进入游戏，选择「经典对决」即可开始。答对题目后，英雄会出招。</p>
+     <p><a href="starfighter/">星穹战机</a>进入大厅后点「开始出击」，课堂教学可选「教师中心」。<a href="play/">星穹对决</a>选择「经典对决」，答对题后英雄会出招。</p>
     </details>
     <details>
      <summary>怎么下载？</summary>
-     <p>本站提供 5.6.0 单文件版，网盘提供完整版本。单文件下载后用 Chrome 或 Edge 打开，不需要安装。网盘提取码是 <b>6666</b>。</p>
+     <p>两款游戏都能在<a href="#download">下载区</a>保存离线版。星穹对决另提供网盘完整版本。单文件下载后用 Chrome 或 Edge 打开，不需要安装。网盘提取码是 <b>6666</b>。</p>
      <p>微信里打不开时，点右上角，选择「在浏览器中打开」。</p>
     </details>
     <details>
      <summary>源码在哪里？</summary>
-     <p>源码在 <a href="https://github.com/HiJiQiMao/star-duel-classroom" target="_blank" rel="noopener">GitHub 仓库</a>。想发给 AI 继续修改，可以复制这条命令：</p>
+     <p>星穹对决源码在 <a href="https://github.com/HiJiQiMao/star-duel-classroom" target="_blank" rel="noopener">GitHub 仓库</a>。想发给 AI 继续修改，可以复制这条命令：</p>
      <code class="clone">git clone https://github.com/HiJiQiMao/star-duel-classroom.git</code>
     </details>
     <details>
      <summary>教师图解手册在哪里？</summary>
-     <p>主页已提供<a href="manual/" target="_blank" rel="noopener">在线手册</a>，完整教师合集和版本说明请从百度网盘获取。</p>
+     <p>星穹对决提供<a href="manual/" target="_blank" rel="noopener">在线手册</a>，完整教师合集和版本说明请从百度网盘获取。</p>
     </details>
    </section>
   </div>
  </section>
 </main>
-<footer><div class="wrap"><span>© HiJiQiMao</span><a href="https://github.com/HiJiQiMao/star-duel-classroom">源码仓库 ↗</a><a href="#top">回到顶部 ↑</a></div></footer>
+<footer><div class="wrap"><span>© HiJiQiMao</span><a href="https://github.com/HiJiQiMao/star-duel-classroom">星穹对决源码 ↗</a><a href="#top">回到顶部 ↑</a></div></footer>
 <dialog id="contact-sheet" aria-labelledby="contacttitle">
  <button id="contact-close" aria-label="关闭"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" aria-hidden="true"><path d="M3 3l10 10m0-10L3 13"/></svg></button>
  <h2 id="contacttitle">联系作者</h2>
