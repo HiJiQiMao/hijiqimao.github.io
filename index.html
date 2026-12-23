@@ -356,7 +356,7 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
     <details>
      <summary>源码在哪里？</summary>
      
-     <code class="clone">git clone https://github.com/HiJiQiMao/star-duel-classroom.git</code>
+     <code class="clone">源码和完整工程随星穹教育课堂包提供，统一从下方网盘获取。</code>
     </details>
     <details>
      <summary>教师图解手册在哪里？</summary>
@@ -406,7 +406,7 @@ sheet.addEventListener('click',e=>{if(e.target===sheet){const r=sheet.getBoundin
 contactSheet.addEventListener('click',e=>{if(e.target===contactSheet){const r=contactSheet.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)contactSheet.close()}});
 donateSheet.addEventListener('click',e=>{if(e.target===donateSheet){const r=donateSheet.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)donateSheet.close()}});
 el('copy-wechat').onclick=async()=>{try{await navigator.clipboard.writeText('Object_Yun');el('contact-notice').textContent='微信号已复制。'}catch{el('contact-notice').textContent='请长按选中 Object_Yun 复制。'}};
-document.querySelector('.copy-clone')?.addEventListener('click',async()=>{const value='git clone https://github.com/HiJiQiMao/star-duel-classroom.git';try{await navigator.clipboard.writeText(value);document.querySelector('.copy-clone').textContent='已复制'}catch{}});
+document.querySelector('.copy-clone')?.addEventListener('click',async()=>{const value='源码和完整工程随星穹教育课堂包提供，统一从下方网盘获取。';try{await navigator.clipboard.writeText(value);document.querySelector('.copy-clone').textContent='已复制'}catch{}});
 el('copy').onclick=async()=>{
  try{await navigator.clipboard.writeText(addr);el('notice').textContent='链接已复制，可以发给朋友了。'}
  catch{const s=window.getSelection(),r=document.createRange();r.selectNodeContents(el('addr'));s.removeAllRanges();s.addRange(r);el('notice').textContent='请长按或选中上方网址复制。'}
