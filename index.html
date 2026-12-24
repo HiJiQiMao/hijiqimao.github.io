@@ -319,6 +319,12 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
   const panels=tabs.map(tab=>document.getElementById(tab.getAttribute('aria-controls')));
   let current=0, drag=null;
 
+  // Start the other covers after the first one, before the first swipe.
+  const [cover,...adjacent]=gallery.querySelectorAll('img');
+  const prepareCovers=()=>adjacent.forEach(image=>{image.loading='eager'});
+  if(cover.complete) prepareCovers();
+  else cover.addEventListener('load',prepareCovers,{once:true});
+
   function select(index,focusTab=false){
    const next=(index+tabs.length)%tabs.length;
    if(next===current) return;
