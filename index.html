@@ -39,9 +39,7 @@ h1{font-size:clamp(58px,7.6vw,96px);line-height:1.09;letter-spacing:-.058em;font
 .byline{margin:10px 0 0;font-size:clamp(18px,2.1vw,26px);letter-spacing:.02em;font-weight:550;line-height:1.42}
 .byline span{color:#1265c8;background:linear-gradient(108deg,#0065c6 7%,#5259d5 47%,#9740b2 82%,#be486a);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .heroimage{width:min(95%,85vh,800px);display:block;margin:clamp(18px,3.3vh,40px) auto 0;height:auto}
-#game{text-align:center;padding-top:clamp(16px,2.8vh,34px)}
 h2{font-size:clamp(32px,4vw,50px);line-height:1.22;letter-spacing:-.036em;font-weight:680}
-#game h2 span{font-size:.92em;letter-spacing:-.05em}
 .lead{font-size:clamp(17px,1.75vw,21px);margin:10px auto 0;color:var(--muted)}
 .actions{justify-content:center;gap:14px;flex-wrap:wrap;margin-top:23px}
 .pill{gap:8px;justify-content:center;border-radius:90px;background:#066ad8;color:#fff;font-size:17px;font-weight:500;line-height:1.25;min-height:48px;padding:12px 24px;transition:background-color .2s}
@@ -116,8 +114,6 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
  h1{font-size:clamp(50px,14vw,74px)}
  .byline{font-size:clamp(17px,4.6vw,23px);margin-top:10px}
  .heroimage{width:100%;margin-top:29px}
- #game{padding-top:30px}
- #game h2{font-size:clamp(28px,8vw,39px)}
  .lead{margin-top:8px;font-size:16px}
  .actions{margin-top:20px;gap:12px}
  .pill{min-height:46px;font-size:16px;padding:11px 20px}
@@ -184,13 +180,74 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
 .nx .nx-slot.filled{color:#165ac4;background:#fff;border:1px solid white;box-shadow:0 8px 20px #3b5a9221;font-weight:600}
 .nx .nx-slot span{color:inherit;font-size:15px;font-weight:600}
 @media(hover:hover){.nx .nx-answer:not([aria-disabled=true]):hover{box-shadow:inset 0 0 0 1px #4384ea99}.nx .nx-place:enabled:hover:before{background:#3e78d552}}
-/* classroom game carousel */
-.games{padding:clamp(56px,7vw,96px) 0 clamp(28px,4vw,52px);background:linear-gradient(180deg,#fff 0%,#f7f9fc 100%)}
-.games-head{position:relative;max-width:720px;margin:0 auto clamp(24px,3vw,36px);text-align:center}.games-head .eyebrow{color:#1769d2;font-size:13px;font-weight:700;letter-spacing:.08em;margin-bottom:10px}.games-head h2{font-size:clamp(38px,4.8vw,58px);line-height:1.08;letter-spacing:-.055em}.games-head .lead{margin:12px auto 0;text-align:center;color:#667085;font-size:17px;line-height:1.65}
-.game-carousel{position:relative;max-width:1100px;margin:0 auto;overflow:visible;touch-action:pan-y;cursor:grab}.game-carousel:active{cursor:grabbing}.game-slides{position:relative;height:clamp(430px,50vw,590px)}.game-slide{display:block;height:100%;padding:0;border:1px solid #dbe3ef;border-radius:30px;background:#0b1224;box-shadow:0 24px 70px #14264b1c;overflow:hidden;opacity:0;visibility:hidden;position:absolute;inset:0;transform:translateX(22px);transition:opacity .35s ease,transform .35s ease,visibility .35s}.game-slide.is-active{opacity:1;visibility:visible;position:relative;transform:translateX(0)}
-.game-art{position:absolute;inset:0;overflow:hidden;border-radius:inherit;background:#0b1224}.game-art:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#07101f1a 0%,#07101f40 35%,#07101fb8 100%),linear-gradient(90deg,#07101f35 0%,#07101f00 55%,#07101f35 100%)}.game-cover{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(1.04) contrast(1.02)}
-.game-copy{position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:min(78%,640px);padding:24px 28px;text-align:center;color:#fff;border:1px solid #ffffff2b;border-radius:24px;background:linear-gradient(180deg,#07101fb8,#07101f8a);box-shadow:0 22px 60px #07101f38;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}.game-label{display:flex;align-items:center;justify-content:center;gap:9px;color:#e1efff;font-size:14px;font-weight:700;letter-spacing:.04em}.game-dot{width:9px;height:9px;flex:0 0 auto;border-radius:50%;background:#66b5ff;box-shadow:0 0 0 5px #66b5ff2b}.flight-dot{background:#63d9ff;box-shadow:0 0 0 5px #63d9ff2b}.game-copy h3{margin-top:13px;font-size:clamp(34px,4.3vw,58px);line-height:1.12;letter-spacing:-.045em;font-weight:720}.game-copy h3 em{font-style:normal;font-size:.45em;letter-spacing:.07em;color:#d8e6f5;margin-left:8px;vertical-align:.12em}.game-copy>p{max-width:520px;margin:14px auto 0;color:#edf4fdd9;font-size:clamp(14px,1.35vw,17px);line-height:1.65}.game-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}.game-actions .pill{font-size:15px;min-height:44px;padding:11px 19px;border-radius:12px;background:#fff;color:#1559ae;box-shadow:0 10px 24px #07101f44;font-weight:650}.game-actions .pill:hover{background:#e9f3ff;color:#0d4b9b}.flight-pill{background:#fff;color:#1559ae}.game-dots{display:flex;justify-content:center;gap:8px;margin-top:14px}.game-dot-btn{width:28px;height:5px;border-radius:99px;background:#cbd5e3;transition:background-color .2s,width .2s}.game-dot-btn.is-active{width:44px;background:#1769d2}
-@media(max-width:699px){.games{padding:48px 0 24px}.games-head{margin:0 20px 22px}.games-head h2{font-size:38px}.games-head .lead{font-size:15px;line-height:1.6}.game-carousel{margin:0 16px}.game-slides{height:clamp(470px,125vw,540px)}.game-slide{border-radius:24px}.game-copy{width:calc(100% - 32px);padding:18px 16px;border-radius:18px}.game-copy h3{font-size:32px;letter-spacing:-.03em}.game-copy>p{font-size:14px;line-height:1.7}.game-actions{margin-top:18px}.game-actions .pill{min-height:44px;padding:11px 17px}.game-art:after{background:linear-gradient(180deg,#07101f1c 0%,#07101f55 36%,#07101fca 100%)}}
+/* 作品展示 */
+#game{padding:clamp(26px,4.5vh,48px) 0 clamp(28px,3vw,40px);scroll-margin-top:-14px;text-align:center}
+#game h2{font-size:clamp(34px,4.1vw,48px);line-height:1.2;letter-spacing:-.02em}
+.work-switch{
+ display:grid;grid-template-columns:repeat(3,1fr);position:relative;isolation:isolate;
+ width:min(100%,372px);margin:22px auto 26px;padding:4px;border-radius:30px;background:#f0f0f2;
+}
+.work-switch:before{
+ content:"";position:absolute;inset:4px auto 4px 4px;z-index:-1;width:calc((100% - 8px) / 3);
+ background:white;border-radius:24px;box-shadow:0 1px 4px #0002,0 0 1px #0002;
+ transform:translateX(calc(var(--selected,0) * 100%));transition:transform .3s cubic-bezier(.2,.7,.2,1);
+}
+.work-switch button{min-height:44px;border-radius:22px;font-size:16px;line-height:1.35;color:#55555a}
+.work-switch button[aria-selected=true]{color:#1d1d1f;font-weight:600}
+.work-switch button:hover{color:#000}
+.work-gallery{
+ display:grid;overflow:hidden;overflow:clip;touch-action:pan-y pinch-zoom;
+ -webkit-user-select:none;user-select:none;cursor:grab;
+}
+.work{grid-area:1/1;min-width:0;display:flex;flex-direction:column;background:white;
+ transform:translateX(calc(var(--slot,0) * (100% + 16px) + var(--drag,0px)));
+ transition:transform .4s cubic-bezier(.22,.74,.18,1);
+}
+.work[aria-hidden=true]{pointer-events:none}
+.work-gallery.dragging{cursor:grabbing}
+.work-gallery.dragging .work,.work.skip{transition:none}
+.work-art{position:relative;overflow:hidden;width:100%;flex:none;aspect-ratio:2.15;border-radius:clamp(18px,2.2vw,28px)}
+.work-art img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#work-duel img{object-position:50% 26%}
+#work-classroom .work-art{
+ display:grid;place-items:center;background:linear-gradient(125deg,#d6e8ff,#e7e5ff 55%,#d3f2f4);
+}
+.experiment{position:absolute;height:87%;aspect-ratio:1384/634;overflow:hidden;border-radius:14px;
+ box-shadow:0 10px 32px #22447724,0 0 0 1px #2233550d}
+/* Show the experiment and controls on desktop, the model and measured angle on phones. */
+.work-art .experiment img{position:absolute;width:104.05%;height:auto;left:-2.02%;top:-25.55%}
+.work-copy{display:flex;justify-content:space-between;align-items:center;flex:1;gap:20px;
+ padding:21px 5px 5px;text-align:left}
+.work-copy p{font-size:17px;line-height:1.5;color:#606065;text-wrap:balance}
+.work-copy strong{display:block;font-size:clamp(22px,2.2vw,26px);font-weight:650;line-height:1.35;
+ color:#1d1d1f;margin-bottom:4px}
+.work-copy .pill{min-height:46px;flex:none;font-size:16px;line-height:1.4;padding:11px 23px;background:#06c}
+.work-copy .pill:hover{background:#076ed4}
+.work-copy .pill:active{background:#004f9e}
+.work-copy .pill svg{width:14px;height:14px}
+.games ~ .study{padding-top:clamp(34px,3.6vw,48px)}
+@media(min-width:700px) and (max-height:840px){
+ #game{padding-top:clamp(22px,3.5vh,30px)}
+ #game .wrap{max-width:clamp(820px,130vh,1000px)}
+ #game h2{font-size:clamp(34px,5.8vh,46px)}
+ .work-switch{margin:16px auto 20px}
+ .work-art{max-height:clamp(320px,100vh - 322px,465px)}
+ .work-copy{padding-top:16px}
+}
+@media(max-width:699px){
+ .work-switch{margin:18px auto 20px}
+ .work-switch button{font-size:15px}
+ .work-art{aspect-ratio:1.6}
+ .work-copy{flex-direction:column;justify-content:flex-start;gap:16px;text-align:center;padding-top:18px}
+ .work-copy p{font-size:16px}
+ .work-copy .pill{min-height:44px;font-size:16px;padding-block:10px;margin-top:auto}
+ .experiment{height:auto;width:100%;aspect-ratio:1.6;border-radius:0;box-shadow:none}
+ .work-art .experiment img{width:200%;left:-27%;top:-51%}
+ #game{scroll-margin-top:-20px}
+ #work-flight img{transform:scale(1.18)}
+}
+@media(prefers-reduced-motion:reduce){.work-switch:before{transition:none}}
+@media(forced-colors:active){.work-switch button[aria-selected=true]{outline:2px solid Highlight;outline-offset:-3px}}
 
 @media(max-width:699px){
  .nx .nx-stage{grid-template-columns:1fr;gap:14px;padding:18px clamp(12px,5vw,28px) 36px;border-radius:24px}
@@ -221,17 +278,121 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
   <img class="heroimage" src="assets/hero-doraemon-v2.webp" fetchpriority="high" width="1774" height="887" alt="哆啦A梦在白色留白中戴着竹蜻蜓飞来">
  </section>
  <section class="games" id="game" aria-labelledby="games-title">
-  <div class="wrap games-head"><div><p class="eyebrow">星穹教育 · 互动课堂</p><h2 id="games-title">星穹作品</h2><p class="lead">把知识做成可以打开、可以试玩、可以带进课堂的作品。</p></div></div>
-  <div class="wrap game-carousel" data-game-carousel tabindex="0" aria-roledescription="轮播">
-   <div class="game-slides">
-    <article class="game-slide is-active" data-game-slide aria-label="第 1 个课堂内容，共 3 个"><div class="game-art duel-art"><img class="game-cover" src="assets/cover-duel.webp" width="1440" height="810" alt="星穹对决实际游戏画面" loading="eager" decoding="async"><div class="game-copy"><div class="game-label"><span class="game-dot duel-dot"></span>课堂对战 · 答题出招</div><h3>星穹对决 <em>NOVA</em></h3><p>把知识题变成一场轻量对决，答对题目就能出招，适合投屏和课堂热身。</p><div class="game-actions"><a class="pill" href="play/" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>直接试玩</a></div></div></div></article>
-    <article class="game-slide" data-game-slide aria-label="第 2 个课堂内容，共 3 个" aria-hidden="true"><div class="game-art flight-art"><img class="game-cover" src="assets/cover-starfighter.webp" width="1440" height="810" alt="星穹战机实际游戏画面" loading="lazy" decoding="async"><div class="game-copy"><div class="game-label"><span class="game-dot flight-dot"></span>课堂飞行 · 答题闯关</div><h3>星穹战机 <em>SUNCHASE</em></h3><p>驾驶战机穿过星轨，把每一道题变成一次推进，适合竞速、闯关和全班挑战。</p><div class="game-actions"><a class="pill flight-pill" href="starfighter/" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>直接试玩</a></div></div></div></article>
-    <article class="game-slide" data-game-slide aria-label="第 3 个课堂内容，共 3 个" aria-hidden="true"><div class="game-art classroom-art"><img class="game-cover" src="assets/cover-classroom.webp" width="1440" height="810" alt="星穹课堂互动实验界面" loading="lazy" decoding="async"><div class="game-copy"><div class="game-label"><span class="game-dot"></span>互动课堂 · 物理实验</div><h3>星穹课堂 <em>CLASSROOM</em></h3><p>面向教师的离线互动教学工具，包含课程讲解、3D 实验和课堂练习。</p><div class="game-actions"><a class="pill" href="https://hijiqimao.github.io/xingqiong-classroom/" target="_blank" rel="noopener">在线打开</a></div></div></div></article>
-   </div><div class="game-dots" role="tablist" aria-label="选择课堂内容"><button class="game-dot-btn is-active" type="button" role="tab" aria-selected="true" aria-label="星穹对决" data-slide-to="0"></button><button class="game-dot-btn" type="button" role="tab" aria-selected="false" aria-label="星穹战机" data-slide-to="1"></button><button class="game-dot-btn" type="button" role="tab" aria-selected="false" aria-label="星穹课堂" data-slide-to="2"></button></div>
+  <div class="wrap" data-game-carousel>
+   <h2 id="games-title">星穹作品</h2>
+   <div class="work-switch" role="tablist" aria-label="选择作品">
+    <button type="button" role="tab" id="tab-duel" aria-controls="work-duel" aria-selected="true">星穹对决</button>
+    <button type="button" role="tab" id="tab-flight" aria-controls="work-flight" aria-selected="false" tabindex="-1">星穹战机</button>
+    <button type="button" role="tab" id="tab-classroom" aria-controls="work-classroom" aria-selected="false" tabindex="-1">星穹课堂</button>
+   </div>
+   <div class="work-gallery" aria-live="polite">
+    <div class="work" id="work-duel" role="tabpanel" aria-labelledby="tab-duel">
+     <div class="work-art"><img src="assets/cover-duel.webp" width="1440" height="810" alt="夕阳下，两位英雄在湖畔擂台上对峙" draggable="false" loading="lazy" decoding="async"></div>
+     <div class="work-copy">
+      <p><strong>课堂对战</strong>答对一道题，英雄就出一招。</p>
+      <a class="pill" href="play/" target="_blank" rel="noopener" aria-label="在线试玩星穹对决"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M3 2.6Q3 .7 4.7 1.7l9 5.2q1.8 1.1 0 2.2l-9 5.2Q3 15.3 3 13.4Z"/></svg>在线试玩</a>
+     </div>
+    </div>
+    <div class="work" id="work-flight" role="tabpanel" aria-labelledby="tab-flight" style="--slot:1" aria-hidden="true" inert>
+     <div class="work-art"><img src="assets/cover-starfighter.webp" width="1440" height="810" alt="红白战机飞过落日下的群山" draggable="false" loading="lazy" decoding="async"></div>
+     <div class="work-copy">
+      <p><strong>飞行闯关</strong>驾驶战机，和同学来场答题竞速。</p>
+      <a class="pill" href="starfighter/" target="_blank" rel="noopener" aria-label="在线试玩星穹战机"><svg viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M3 2.6Q3 .7 4.7 1.7l9 5.2q1.8 1.1 0 2.2l-9 5.2Q3 15.3 3 13.4Z"/></svg>在线试玩</a>
+     </div>
+    </div>
+    <div class="work" id="work-classroom" role="tabpanel" aria-labelledby="tab-classroom" style="--slot:-1" aria-hidden="true" inert>
+     <div class="work-art"><div class="experiment"><img src="assets/cover-classroom.webp" width="1440" height="810" alt="星穹课堂的甲烷实验，选中两个氢原子测量键角" draggable="false" loading="lazy" decoding="async"></div></div>
+     <div class="work-copy">
+      <p><strong>3D 互动实验</strong>搭出甲烷分子，测一测键角。</p>
+      <a class="pill" href="https://hijiqimao.github.io/xingqiong-classroom/" target="_blank" rel="noopener" aria-label="进入星穹课堂">进入课堂</a>
+     </div>
+    </div>
+   </div>
   </div>
  </section>
  <script>
- (()=>{const c=document.querySelector('[data-game-carousel]');if(!c)return;const s=[...c.querySelectorAll('[data-game-slide]')],d=[...c.querySelectorAll('.game-dot-btn')];let i=0,t,startX=null,startY=null;function show(x,auto=true){i=(x+s.length)%s.length;s.forEach((v,j)=>{const on=j===i;v.classList.toggle('is-active',on);v.setAttribute('aria-hidden',String(!on))});d.forEach((v,j)=>{const on=j===i;v.classList.toggle('is-active',on);v.setAttribute('aria-selected',String(on))});if(auto)restart()}function restart(){clearTimeout(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setTimeout(()=>show(i+1),7000)}function pause(){clearTimeout(t)}function point(e){return e.touches?e.touches[0]:e}function begin(e){const p=point(e);startX=p.clientX;startY=p.clientY;if(c.setPointerCapture&&e.pointerId!=null)c.setPointerCapture(e.pointerId);pause()}function move(e){if(startX===null)return;const p=point(e),dx=p.clientX-startX,dy=p.clientY-startY;if(Math.abs(dx)>Math.abs(dy)&&Math.abs(dx)>8)e.preventDefault()}function end(e){if(startX===null)return;const p=point(e),dx=p.clientX-startX,dy=p.clientY-startY;startX=startY=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.2)show(i+(dx<0?1:-1));else restart()}c.querySelectorAll('[data-slide-to]').forEach(v=>v.onclick=()=>show(+v.dataset.slideTo));c.onmouseenter=pause;c.onmouseleave=restart;c.onfocusin=pause;c.onfocusout=e=>{if(!c.contains(e.relatedTarget))restart()};c.onkeydown=e=>{if(e.key==='ArrowLeft'){e.preventDefault();show(i-1)}if(e.key==='ArrowRight'){e.preventDefault();show(i+1)}};c.addEventListener('pointerdown',begin,{passive:true});c.addEventListener('pointermove',move,{passive:false});c.addEventListener('pointerup',end,{passive:true});c.addEventListener('pointercancel',end,{passive:true});show(0)})();
+ (()=>{
+  const root=document.querySelector('[data-game-carousel]');
+  const selector=root.querySelector('.work-switch');
+  const tabs=[...selector.querySelectorAll('[role=tab]')];
+  const gallery=root.querySelector('.work-gallery');
+  const panels=tabs.map(tab=>document.getElementById(tab.getAttribute('aria-controls')));
+  let current=0, drag=null;
+
+  function select(index,focusTab=false){
+   const next=(index+tabs.length)%tabs.length;
+   if(next===current) return;
+   const moveFocus=focusTab || panels[current].contains(document.activeElement) || selector.contains(document.activeElement);
+   selector.style.setProperty('--selected',next);
+   tabs.forEach((tab,i)=>{
+    tab.setAttribute('aria-selected',String(i===next));
+    tab.tabIndex=i===next?0:-1;
+   });
+   if(moveFocus) tabs[next].focus({preventScroll:true});
+   panels.forEach((panel,i)=>{
+    // The third panel moves between the two offscreen positions without crossing the active one.
+    panel.classList.toggle('skip',i!==current && i!==next);
+    const offset=i-next;
+    panel.style.setProperty('--slot',Math.abs(offset)>1?-Math.sign(offset):offset);
+    panel.inert=i!==next;
+    panel.setAttribute('aria-hidden',String(i!==next));
+   });
+   current=next;
+  }
+
+  tabs.forEach((tab,i)=>tab.addEventListener('click',()=>select(i)));
+  root.addEventListener('keydown',event=>{
+   if(event.altKey || event.ctrlKey || event.metaKey || drag) return;
+   const keys={ArrowLeft:current-1,ArrowRight:current+1,Home:0,End:tabs.length-1};
+   if(!Object.hasOwn(keys,event.key)) return;
+   event.preventDefault();
+   select(keys[event.key],true);
+  });
+
+  // Accumulate horizontal trackpad movement, ignoring inertia after a page change.
+  let wheelDelta=0, lastWheel=0, wheelDone=false;
+  gallery.addEventListener('wheel',event=>{
+   if(drag || event.ctrlKey || Math.abs(event.deltaX)<=Math.abs(event.deltaY)) return;
+   if(event.cancelable) event.preventDefault();
+   if(event.timeStamp-lastWheel>180){wheelDelta=0;wheelDone=false}
+   lastWheel=event.timeStamp;
+   if(wheelDone) return;
+   wheelDelta+=event.deltaX*(event.deltaMode===1?16:event.deltaMode===2?gallery.clientWidth:1);
+   if(Math.abs(wheelDelta)>=44){
+    wheelDone=true;
+    select(current+Math.sign(wheelDelta));
+   }
+  },{passive:false});
+
+  gallery.addEventListener('pointerdown',event=>{
+   if(drag || !event.isPrimary || event.button!==0 || event.target.closest('a,button')) return;
+   drag={id:event.pointerId,x:event.clientX,y:event.clientY,horizontal:false};
+   gallery.setPointerCapture(event.pointerId);
+  });
+  gallery.addEventListener('pointermove',event=>{
+   if(drag?.id!==event.pointerId) return;
+   const dx=event.clientX-drag.x, dy=event.clientY-drag.y;
+   if(!drag.horizontal){
+    if(Math.max(Math.abs(dx),Math.abs(dy))<6) return;
+    if(Math.abs(dx)<=Math.abs(dy)){drag=null;return}
+    drag.horizontal=true;
+    gallery.classList.add('dragging');
+    panels.forEach(panel=>panel.classList.remove('skip'));
+   }
+   const width=gallery.clientWidth;
+   gallery.style.setProperty('--drag',Math.max(-width,Math.min(width,dx))+'px');
+  });
+  function release(event){
+   if(drag?.id!==event.pointerId) return;
+   const dx=event.clientX-drag.x;
+   const change=drag.horizontal && event.type==='pointerup' && Math.abs(dx)>Math.min(56,gallery.clientWidth*.12);
+   drag=null;
+   gallery.classList.remove('dragging');
+   gallery.style.removeProperty('--drag');
+   if(change) select(current-Math.sign(dx));
+  }
+  for(const type of ['pointerup','pointercancel','lostpointercapture']) gallery.addEventListener(type,release);
+ })();
  </script>
 
  <section class="study" id="download" aria-labelledby="materials">
