@@ -8,6 +8,7 @@
 <meta name="description" content="我是 HiJiQiMao，做游戏、拍短片，也探索人工智能。在线试玩《星穹对决》，下载单文件版或获取完整教师版本。">
 <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
 <link rel="canonical" href="https://hijiqimao.github.io/">
+<link rel="preload" as="image" href="assets/hero-doraemon-v2.webp" type="image/webp">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hijiqimao.github.io/">
 <meta property="og:image" content="https://hijiqimao.github.io/assets/hero-doraemon-v2.webp">
@@ -104,9 +105,13 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
 .donate-actions{display:flex;justify-content:center;margin-top:20px}.donate-actions .pill{font-size:15px;min-height:42px;padding:10px 24px}@media(max-width:699px){
  .wrap{width:calc(100% - 32px)}
  .narrow{width:calc(100% - 32px)}
- nav{min-height:52px;font-size:14px}
- .navlinks{gap:clamp(15px,4.4vw,30px)}
+ nav{min-height:52px;font-size:14px;gap:12px;overflow:hidden}
+ .brand{flex:0 0 auto}
+ .navlinks{min-width:0;flex:1 1 auto;justify-content:flex-start;gap:18px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-inline:contain}
+ .navlinks::-webkit-scrollbar{display:none}
+ .navlinks a,.navlinks .share{flex:0 0 auto;white-space:nowrap}
  .brand img{width:30px}
+ .study{content-visibility:auto;contain-intrinsic-size:1000px}
  .hero{padding-top:clamp(35px,6vh,62px)}
  h1{font-size:clamp(50px,14vw,74px)}
  .byline{font-size:clamp(17px,4.6vw,23px);margin-top:10px}
@@ -182,9 +187,9 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
 /* classroom game carousel */
 .games{padding:clamp(48px,6vw,82px) 0 clamp(58px,7vw,94px);background:#fff}
 .games-head{position:relative;text-align:center;margin-bottom:28px}.games-head .eyebrow{color:#1769d2;font-size:14px;font-weight:650;letter-spacing:.08em;margin-bottom:8px}.games-head h2{font-size:clamp(34px,4.2vw,50px)}.games-head .lead{margin:10px auto 0;text-align:center}.game-carousel{position:relative;overflow:hidden}.game-slides{position:relative;min-height:430px}.game-slide{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:stretch;gap:clamp(26px,5vw,72px);padding:clamp(26px,4vw,46px);border:1px solid #e7ebf3;border-radius:30px;background:linear-gradient(122deg,#f7f9fd,#eef4ff);box-shadow:0 16px 50px #2d5ca30e;opacity:0;visibility:hidden;position:absolute;inset:0;transform:translateX(22px);transition:opacity .35s ease,transform .35s ease,visibility .35s}.game-slide.is-active{opacity:1;visibility:visible;position:relative;transform:translateX(0)}
-.game-art{position:relative;min-height:340px;border-radius:23px;overflow:hidden;box-shadow:0 16px 35px #21355a20;background:#eef3fb}.game-cover{display:block;width:100%;height:100%;min-height:340px;object-fit:cover;object-position:center;border-radius:inherit}
+.game-art{position:relative;min-height:340px;border-radius:23px;overflow:hidden;box-shadow:0 16px 35px #21355a20;background:#eef3fb}.game-cover-picture{display:block;width:100%;height:100%;min-height:340px}.game-cover{display:block;width:100%;height:100%;min-height:340px;object-fit:cover;object-position:center;border-radius:inherit}
 .game-copy{align-self:center;min-width:0;max-width:430px}.game-label{display:flex;align-items:center;gap:8px;color:#2267bd;font-size:14px;font-weight:650;letter-spacing:.04em}.game-dot{width:9px;height:9px;border-radius:50%;background:#2b82ee;box-shadow:0 0 0 5px #2b82ee1c}.flight-dot{background:#16a4be;box-shadow:0 0 0 5px #16a4be1c}.game-copy h3{margin-top:14px;font-size:clamp(28px,3.3vw,43px);line-height:1.2;letter-spacing:-.04em}.game-copy h3 em{font-style:normal;font-size:.62em;letter-spacing:.08em;color:#71809a;margin-left:5px}.game-copy>p{margin-top:16px;color:#5c6575;font-size:16px;line-height:1.85}.game-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.game-actions .pill{font-size:15px;min-height:44px;padding:11px 19px}.flight-pill{background:#087eaa}.flight-pill:hover{background:#099bc9}.game-dots{display:flex;justify-content:center;gap:8px;margin-top:18px}.game-dot-btn{width:28px;height:5px;border-radius:99px;background:#dbe2ed;transition:background-color .2s,width .2s}.game-dot-btn.is-active{width:44px;background:#1769d2}
-@media(max-width:699px){.games{padding-top:44px}.games-head{margin-bottom:22px}.games-head .lead{font-size:15px;line-height:1.6}game-slides{min-height:0}.game-slide{grid-template-columns:1fr;gap:22px;padding:16px;border-radius:24px}.game-art{min-height:220px}.game-cover{min-height:220px}.game-copy{padding:0 5px 8px}.game-copy h3{font-size:30px}.game-copy>p{font-size:15px;line-height:1.7}.game-actions .pill{flex:1 1 auto}}
+@media(max-width:699px){.games{padding-top:44px}.games-head{margin-bottom:22px}.games-head .lead{font-size:15px;line-height:1.6}game-slides{min-height:0}.game-slide{grid-template-columns:1fr;gap:22px;padding:16px;border-radius:24px}.game-art{min-height:220px}.game-cover-picture,.game-cover{min-height:220px}.game-copy{padding:0 5px 8px}.game-copy h3{font-size:30px}.game-copy>p{font-size:15px;line-height:1.7}.game-actions .pill{flex:1 1 auto}}
 
 @media(max-width:699px){
  .nx .nx-stage{grid-template-columns:1fr;gap:14px;padding:18px clamp(12px,5vw,28px) 36px;border-radius:24px}
@@ -219,13 +224,13 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
   <div class="wrap games-head"><div><p class="eyebrow">星穹教育 · 互动课堂</p><h2 id="games-title">游戏</h2><p class="lead">两款课堂游戏，选择一个，打开即玩。</p></div></div>
   <div class="wrap game-carousel" data-game-carousel tabindex="0" aria-roledescription="轮播">
    <div class="game-slides">
-    <article class="game-slide is-active" data-game-slide aria-label="第 1 个游戏，共 2 个"><div class="game-art duel-art"><img class="game-cover" src="assets/cover-duel-start.png" alt="星穹对决开始页面" loading="eager"></div><div class="game-copy"><div class="game-label"><span class="game-dot duel-dot"></span>课堂对战 · 答题出招</div><h3>星穹对决 <em>NOVA</em></h3><p>把知识题变成一场轻量对决，答对题目就能出招，适合投屏和课堂热身。</p><div class="game-actions"><a class="pill" href="play/" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>直接试玩</a></div></div></article>
-    <article class="game-slide" data-game-slide aria-label="第 2 个游戏，共 2 个" aria-hidden="true"><div class="game-art flight-art"><img class="game-cover" src="assets/cover-starfighter-latest.png" alt="星穹战机最新游戏画面" loading="lazy"></div><div class="game-copy"><div class="game-label"><span class="game-dot flight-dot"></span>课堂飞行 · 答题闯关</div><h3>星穹战机 <em>SUNCHASE</em></h3><p>驾驶战机穿过星轨，把每一道题变成一次推进，适合竞速、闯关和全班挑战。</p><div class="game-actions"><a class="pill flight-pill" href="starfighter/" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>直接试玩</a></div></div></article>
+    <article class="game-slide is-active" data-game-slide aria-label="第 1 个游戏，共 2 个"><div class="game-art duel-art"><picture class="game-cover-picture"><source type="image/webp" srcset="assets/cover-duel-start.webp"><img class="game-cover" src="assets/cover-duel-start.png" width="1280" height="720" alt="星穹对决开始页面" loading="lazy" decoding="async"></picture></div><div class="game-copy"><div class="game-label"><span class="game-dot duel-dot"></span>课堂对战 · 答题出招</div><h3>星穹对决 <em>NOVA</em></h3><p>把知识题变成一场轻量对决，答对题目就能出招，适合投屏和课堂热身。</p><div class="game-actions"><a class="pill" href="play/" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>直接试玩</a></div></div></article>
+    <article class="game-slide" data-game-slide aria-label="第 2 个游戏，共 2 个" aria-hidden="true"><div class="game-art flight-art"><picture class="game-cover-picture"><source type="image/webp" data-srcset="assets/cover-starfighter-latest.webp"><img class="game-cover" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-src="assets/cover-starfighter-latest.png" width="1280" height="900" alt="星穹战机最新游戏画面" loading="lazy" decoding="async"></picture></div><div class="game-copy"><div class="game-label"><span class="game-dot flight-dot"></span>课堂飞行 · 答题闯关</div><h3>星穹战机 <em>SUNCHASE</em></h3><p>驾驶战机穿过星轨，把每一道题变成一次推进，适合竞速、闯关和全班挑战。</p><div class="game-actions"><a class="pill flight-pill" href="starfighter/" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true" fill="currentColor"><path d="M5 3.5q0-2 2-1l10 6.2q2 1.3 0 2.6L7 17.5q-2 1-2-1z"/></svg>直接试玩</a></div></div></article>
    </div><div class="game-dots" role="tablist" aria-label="选择游戏"><button class="game-dot-btn is-active" type="button" role="tab" aria-selected="true" aria-label="星穹对决" data-slide-to="0"></button><button class="game-dot-btn" type="button" role="tab" aria-selected="false" aria-label="星穹战机" data-slide-to="1"></button></div>
   </div>
  </section>
  <script>
- (()=>{const c=document.querySelector('[data-game-carousel]');if(!c)return;const s=[...c.querySelectorAll('[data-game-slide]')],d=[...c.querySelectorAll('.game-dot-btn')];let i=0,t;function show(x,auto=true){i=(x+s.length)%s.length;s.forEach((v,j)=>{const on=j===i;v.classList.toggle('is-active',on);v.setAttribute('aria-hidden',String(!on))});d.forEach((v,j)=>{const on=j===i;v.classList.toggle('is-active',on);v.setAttribute('aria-selected',String(on))});if(auto)restart()}function restart(){clearTimeout(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setTimeout(()=>show(i+1),7000)}function pause(){clearTimeout(t)}c.querySelectorAll('[data-slide-to]').forEach(v=>v.onclick=()=>show(+v.dataset.slideTo));c.onmouseenter=pause;c.onmouseleave=restart;c.onfocusin=pause;c.onfocusout=e=>{if(!c.contains(e.relatedTarget))restart()};c.onkeydown=e=>{if(e.key==='ArrowLeft'){e.preventDefault();show(i-1)}if(e.key==='ArrowRight'){e.preventDefault();show(i+1)}};show(0)})();
+ (()=>{const c=document.querySelector('[data-game-carousel]');if(!c)return;const s=[...c.querySelectorAll('[data-game-slide]')],d=[...c.querySelectorAll('.game-dot-btn')];let i=0,t;function load(v){const source=v.querySelector('source[data-srcset]');if(source){source.srcset=source.dataset.srcset;source.removeAttribute('data-srcset')}const image=v.querySelector('img[data-src]');if(image){image.src=image.dataset.src;image.removeAttribute('data-src')}}function show(x,auto=true){i=(x+s.length)%s.length;load(s[i]);s.forEach((v,j)=>{const on=j===i;v.classList.toggle('is-active',on);v.setAttribute('aria-hidden',String(!on))});d.forEach((v,j)=>{const on=j===i;v.classList.toggle('is-active',on);v.setAttribute('aria-selected',String(on))});if(auto)restart()}function restart(){clearTimeout(t);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setTimeout(()=>show(i+1),7000)}function pause(){clearTimeout(t)}c.querySelectorAll('[data-slide-to]').forEach(v=>v.onclick=()=>show(+v.dataset.slideTo));c.onmouseenter=pause;c.onmouseleave=restart;c.onfocusin=pause;c.onfocusout=e=>{if(!c.contains(e.relatedTarget))restart()};c.onkeydown=e=>{if(e.key==='ArrowLeft'){e.preventDefault();show(i-1)}if(e.key==='ArrowRight'){e.preventDefault();show(i+1)}};show(0)})();
  </script>
 
  <section class="study" id="download" aria-labelledby="materials">
@@ -267,7 +272,7 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
 <dialog id="contact-sheet" aria-labelledby="contacttitle">
  <button id="contact-close" aria-label="关闭"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" aria-hidden="true"><path d="M3 3l10 10m0-10L3 13"/></svg></button>
  <h2 id="contacttitle">联系作者</h2>
- <img class="contact-qr" src="assets/wechat-qr.jpg" width="206" height="206" alt="微信二维码">
+ <img class="contact-qr" src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-src="assets/wechat-qr.jpg" width="206" height="206" alt="微信二维码" loading="lazy" decoding="async">
  <p class="contact-copy">微信号 Object_Yun，欢迎添加微信交流</p>
  <div class="wechat-id"><code>Object_Yun</code><button class="pill" id="copy-wechat">复制微信号</button></div>
  <p role="status" id="contact-notice"></p>
@@ -277,8 +282,8 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
  <h2 id="donatetitle">赞赏作者</h2>
  <p class="donate-lead">如果这个项目对你有帮助，欢迎支持一下。</p>
  <div class="donate-methods">
-  <a class="donate-method" href="assets/alipay-qr.jpg" target="_blank" rel="noopener"><img src="assets/alipay-qr.jpg" alt="支付宝赞赏二维码"><span><b>支付宝</b><small>扫码支持作者</small></span></a>
-  <a class="donate-method" href="assets/wechat-pay-qr.jpg" target="_blank" rel="noopener"><img src="assets/wechat-pay-qr.jpg" alt="微信赞赏二维码"><span><b>微信支付</b><small>扫码支持作者</small></span></a>
+  <a class="donate-method" href="assets/alipay-qr.jpg" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-src="assets/alipay-qr.jpg" width="512" height="512" alt="支付宝赞赏二维码" loading="lazy" decoding="async"><span><b>支付宝</b><small>扫码支持作者</small></span></a>
+  <a class="donate-method" href="assets/wechat-pay-qr.jpg" target="_blank" rel="noopener"><img src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" data-src="assets/wechat-pay-qr.jpg" width="512" height="512" alt="微信赞赏二维码" loading="lazy" decoding="async"><span><b>微信支付</b><small>扫码支持作者</small></span></a>
  </div>
  <div class="donate-actions"><button class="pill line" id="donate-contact" type="button">联系作者</button></div>
 </dialog>
@@ -292,9 +297,10 @@ dialog .pill{min-height:44px;font-size:15px;padding:11px 18px}
 </dialog>
 <script>
 const el=id=>document.getElementById(id),sheet=el('sheet'),addr=el('addr').textContent,contactSheet=el('contact-sheet'),donateSheet=el('donate-sheet');
-el('contact').onclick=()=>{el('contact-notice').textContent='';contactSheet.showModal()};
+const loadDialogImages=dialog=>dialog.querySelectorAll('img[data-src]').forEach(img=>{img.src=img.dataset.src;img.removeAttribute('data-src')});
+el('contact').onclick=()=>{loadDialogImages(contactSheet);el('contact-notice').textContent='';contactSheet.showModal()};
 el('contact-close').onclick=()=>contactSheet.close();
-const openDonate=()=>donateSheet.showModal();
+const openDonate=()=>{loadDialogImages(donateSheet);donateSheet.showModal()};
 el('support-trigger').onclick=openDonate;
 el('donate-close').onclick=()=>donateSheet.close();
 el('donate-contact').onclick=()=>{donateSheet.close();el('contact-notice').textContent='';contactSheet.showModal()};
