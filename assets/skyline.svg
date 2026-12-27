@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 490" preserveAspectRatio="none" fill="none">
+ <defs>
+  <linearGradient id="cloud" x2="0" y2="1">
+   <stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity=".12"/>
+  </linearGradient>
+  <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/>
+  </linearGradient>
+  <linearGradient id="ray" x2="0" y2="1">
+   <stop stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/>
+  </linearGradient>
+  <path id="puff" d="M0 78q5-13 36-13C34 40 55 32 74 43 95-15 164 0 171 39q29-9 42 15 18-7 30 9 22 3 28 15Z"/>
+  <path id="gleam" d="M0-10Q1-1 8 0Q1 1 0 10Q-1 1-8 0Q-1-1 0-10"/>
+ </defs>
+ <g fill="url(#ray)" opacity=".74">
+  <path d="M1220 0h32L654 469H499Z"/><path d="M1290 0h12L795 430h-65Z"/>
+ </g>
+ <g fill="url(#cloud)">
+  <use href="#puff" transform="translate(-116 125) scale(1.1 .96)" opacity=".9"/>
+  <use href="#puff" transform="translate(752 56) scale(.53 .48)" opacity=".73"/>
+  <use href="#puff" transform="translate(1437 112) scale(1.1)" opacity=".91"/>
+  <use href="#puff" transform="translate(589 296) scale(.88 .65)" opacity=".57"/>
+ </g>
+ <g fill="white">
+  <use href="#gleam" x="190" y="104"/><use href="#gleam" x="874" y="200"/><use href="#gleam" x="1352" y="77"/><use href="#gleam" x="1474" y="247"/>
+  <circle cx="948" cy="136" r="3"/><circle cx="1376" cy="119" r="2.8"/><circle cx="1419" cy="98" r="1.9"/><circle cx="727" cy="261" r="3"/>
+ </g>
+ <!-- Three banks of clouds, dissolving into the white page -->
+ <path fill="#fff" opacity=".46" d="M0 302c76-39 129 31 125 66 52-34 104-6 114 30 68-32 109-2 120 18q56-13 93 14h165q84-48 142-14c21-60 97-94 167-54 24-57 116-61 143-4 65-33 136-19 172 6 12-35 44-59 96-47 17-46 70-48 101-24 31-65 103-84 162-53v250H0Z"/>
+ <path fill="url(#cloud)" d="M0 268c28 10 52 29 62 64 49-14 89 15 98 54 25-10 61-1 78 24q39-18 82 5l155 75H0ZM890 475c35-92 139-99 189-61 14-25 59-30 83-22 26-39 83-53 126-26 24-55 100-70 138-31 18-30 43-45 78-42 15-57 61-78 96-76v273H850Z"/>
+ <path fill="#fff" opacity=".87" d="M0 358q76-21 113 46 42-15 82 21t135 6q39-16 91 15 97-55 180-5 30-35 85-19 71-84 167-19 63-13 107 25 127-55 208-10 64-62 137-25c26-37 95-50 129-12 19-39 72-58 120-44q20-30 46-36v189H0Z"/>
+ <path d="M0 370h1600v120H0z" fill="url(#sky)"/>
+</svg>
